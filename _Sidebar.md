@@ -1,3 +1,11 @@
 # ![Confectory logo](https://github.com/oswaldobapvicjr/confectory/blob/master/resources/confectory-logo.svg)
 
-- [Overview](https://github.com/oswaldobapvicjr/confectory/wiki/Home/)
+- [Home](https://github.com/oswaldobapvicjr/confectory/wiki/Home/)
+- [Overview](https://github.com/oswaldobapvicjr/confectory/wiki/Overview/)
+- [Download](https://github.com/oswaldobapvicjr/confectory/wiki/Download/)
+- Examples
+- Javadoc
+- Release notes
+- FAQ
+
+---
