@@ -4,7 +4,7 @@
 - [Overview](https://github.com/oswaldobapvicjr/confectory/wiki/Overview/)
 - [Download](https://github.com/oswaldobapvicjr/confectory/wiki/Download/)
 - Examples
-- Javadoc
+- [Javadoc](https://github.com/oswaldobapvicjr/confectory/wiki/Javadoc/)
 - [Release notes](https://github.com/oswaldobapvicjr/confectory/wiki/Release-notes/)
 - FAQ
 
