@@ -5,7 +5,7 @@
 - [Download](https://github.com/oswaldobapvicjr/confectory/wiki/Download/)
 - Examples
 - Javadoc
-- Release notes
+- [Release notes](https://github.com/oswaldobapvicjr/confectory/wiki/Release-notes/)
 - FAQ
 
 ---
