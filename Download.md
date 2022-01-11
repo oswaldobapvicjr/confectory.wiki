@@ -2,6 +2,8 @@
 
 Because Confectory is a **modular** project, we offer separate dependencies that can be selected according to your needs, reducing the amount of unintended transitive dependencies in your application.
 
+## Latest release: 1.0.1 <sup>(2022-01)</sup>
+
 Click on the Maven Central Repository link associated with each module for instructions on how to configure that module in your project or direct links to the actual JAR file in the repository.
 
 | Module                                  | Maven Central Repository link                                                                     |
@@ -14,3 +16,7 @@ Click on the Maven Central Repository link associated with each module for instr
 | **confectory-datamapper-jackson2-yaml** | [1.0.1](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-yaml/1.0.1/jar) |
 | **confectory-datamapper-jackson2-toml** | under construction                                                                                |
 | **confectory-datamapper-snakeyaml**     | under construction                                                                                |
+
+***
+
+For older releases, [click here](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory*).
