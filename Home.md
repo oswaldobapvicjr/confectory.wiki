@@ -1,1 +1,3 @@
-Welcome to the confectory wiki!
+**Welcome to the Confectory Wiki!**
+
+Use the sidebar to navigate through the contents.
