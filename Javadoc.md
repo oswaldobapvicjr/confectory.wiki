@@ -1,0 +1,84 @@
+This page contains links to the Javadoc API Documentation for each module and version.
+
+## Latest release: 1.0.1 <sup>(2022-01)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [1.0.1](https://javadoc.io/doc/net.obvj/confectory-core/1.0.1)                     |
+| **confectory-datamapper-lite**          | [1.0.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/1.0.1)          |
+| **confectory-datamapper-gson**          | [1.0.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-gson/1.0.1)          |
+| **confectory-datamapper-jackson2-json** | [1.0.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/1.0.1) |
+| **confectory-datamapper-jackson2-xml**  | [1.0.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/1.0.1)  |
+| **confectory-datamapper-jackson2-yaml** | [1.0.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/1.0.1) |
+
+***
+
+<details>
+<summary>Older releases</summary>
+
+## 1.0.0 <sup>(2021-12)</sup> 
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [1.0.0](https://javadoc.io/doc/net.obvj/confectory-core/1.0.0)                     |
+| **confectory-datamapper-lite**          | [1.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/1.0.0)          |
+| **confectory-datamapper-gson**          | [1.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-gson/1.0.0)          |
+| **confectory-datamapper-jackson2-json** | [1.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/1.0.0) |
+| **confectory-datamapper-jackson2-xml**  | [1.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/1.0.0)  |
+| **confectory-datamapper-jackson2-yaml** | [1.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/1.0.0) |
+
+***
+
+## 0.4.0 <sup>(2021-11)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [0.4.0](https://javadoc.io/doc/net.obvj/confectory-core/0.4.0)                     |
+| **confectory-datamapper-lite**          | [0.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/0.4.0)          |
+| **confectory-datamapper-gson**          | [0.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-gson/0.4.0)          |
+| **confectory-datamapper-jackson2-json** | [0.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/0.4.0) |
+| **confectory-datamapper-jackson2-xml**  | [0.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/0.4.0)  |
+| **confectory-datamapper-jackson2-yaml** | [0.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/0.4.0) |
+
+***
+
+## 0.3.1 <sup>(2021-10)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [0.3.1](https://javadoc.io/doc/net.obvj/confectory-core/0.3.1)                     |
+| **confectory-datamapper-lite**          | [0.3.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/0.3.1)          |
+| **confectory-datamapper-jackson2-json** | [0.3.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/0.3.1) |
+| **confectory-datamapper-jackson2-xml**  | [0.3.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/0.3.1)  |
+| **confectory-datamapper-jackson2-yaml** | [0.3.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/0.3.1) |
+
+***
+
+## 0.3.0 <sup>(2021-10)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [0.3.0](https://javadoc.io/doc/net.obvj/confectory-core/0.3.0)                     |
+| **confectory-datamapper-lite**          | [0.3.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/0.3.0)          |
+| **confectory-datamapper-jackson2-json** | [0.3.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/0.3.0) |
+| **confectory-datamapper-jackson2-xml**  | [0.3.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/0.3.0)  |
+| **confectory-datamapper-jackson2-yaml** | [0.3.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/0.3.0) |
+
+***
+
+## 0.2.0 <sup>(2021-09)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [0.2.0](https://javadoc.io/doc/net.obvj/confectory-core/0.2.0)                     |
+| **confectory-datamapper-lite**          | [0.2.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/0.2.0)          |
+
+***
+
+## 0.1.0 <sup>(2021-08)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [0.1.0](https://javadoc.io/doc/net.obvj/confectory-core/0.1.0)                     |
+
+</details>
