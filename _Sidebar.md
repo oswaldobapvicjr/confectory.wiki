@@ -7,5 +7,3 @@
 - [Javadoc](https://github.com/oswaldobapvicjr/confectory/wiki/Javadoc/)
 - [Release notes](https://github.com/oswaldobapvicjr/confectory/wiki/Release-notes/)
 - FAQ
-
----
