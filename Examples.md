@@ -6,7 +6,13 @@
 - [[Load YAML document as POJO using Jackson 2|Examples#Load-yaml-document-as-pojo-using-jackson-2]]
 - [[Load TOML document as Jackson's JsonNode|Examples#Load-toml-document-as-jacksons-jsonnode]]
 
+
+
+
 ***
+
+
+
 
 ## Load properties file from classpath
 
@@ -39,7 +45,13 @@ System.out.println(config.getString("my-host"));
 </td></tr>
 </table>
 
+
+
+
 ***
+
+
+
 
 ## Load JSON document from the file system as JSONObject
 
@@ -78,7 +90,13 @@ JSONObject json = config.getBean();
 </td></tr>
 </table>
 
+
+
+
 ***
+
+
+
 
 ## Load XML document from URL as JSONObject
 
@@ -121,7 +139,7 @@ Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
 
 > ℹ️ The generated JSON object may vary depending on the selected `Mapper` implementation.
 
-3. If you want to check the parse result, you can print the generated JSONObject:
+2. If you want to check the parse result, you can print the generated JSONObject:
 
 ````java
 JSONObject json = config.getBean();
@@ -146,7 +164,7 @@ System.out.println(json.toString(2)); // pretty-printed JSON with indentation fa
 }}
 ````
 
-2. Use the *getters* available in the `Configuration` class to access the loaded properties values using JSONPath expressions:
+3. Use the *getters* available in the `Configuration` class to access the loaded properties values using JSONPath expressions:
 
 ````java
 System.out.println(config.getString("**.agent[?(@.class=='Agent1')].interval")); // result: "*/2 * * * *"
@@ -158,11 +176,70 @@ System.out.println(config.getString("**.agent[?(@.class=='Agent1')].interval"));
 </td></tr>
 </table>
 
+
+
+
 ***
+
+
+
 
 ## Load JSON document as POJO using Gson
 
-Coming soon...
+This example demonstrates how to load a JSON document into a POJO (user-defined object) using Gson as the mapping provider.
+
+| :information_source: Required module  |  confectory-datamapper-gson |
+|---------------------------------------|-----------------------------|
+
+> Suppose you have the following JSON document:
+
+````json
+{
+  "enabled": true,
+  "agents": [
+    {
+      "class": "Agent1",
+      "interval": "*/2 * * * *"
+    },
+    {
+      "class": "Agent2",
+      "interval": "10s"
+    }
+  ]
+}
+````
+
+> And the following classes:
+
+````java
+public class MyBean {
+    private boolean enabled;
+    private List<Agent> agents;
+    // getters and setters omitted
+}
+...
+class Agent {
+    @SerializedName("class") // com.google.gson.annotations
+    private String clazz;
+    private String interval;
+    // getters and setters omitted
+}
+````
+
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `MyBean`, combined with the `GsonJsonToObjectMapper`:
+
+````java
+Configuration<MyBean> config = new ConfigurationBuilder<MyBean>()
+        .source("classpath://testfiles/agents.json") // dynamic source
+        .mapper(new GsonJsonToObjectMapper<>(MyBean.class))
+        .build();
+````
+
+2. Use the `getBean()` method available in the `Configuration` class to access the loaded object:
+
+````java
+MyBean myBean = config.getBean();
+````
 
 <table>
 <tr><td>
@@ -170,7 +247,13 @@ Coming soon...
 </td></tr>
 </table>
 
+
+
+
 ***
+
+
+
 
 ## Load YAML document as JSONObject using SnakeYAML
 
@@ -182,7 +265,13 @@ Coming soon...
 </td></tr>
 </table>
 
+
+
+
 ***
+
+
+
 
 ## Load YAML document as POJO using Jackson 2
 
@@ -194,7 +283,13 @@ Coming soon...
 </td></tr>
 </table>
 
+
+
+
 ***
+
+
+
 
 ## Load TOML document as Jackson's JsonNode
 
@@ -205,5 +300,8 @@ Coming soon...
 🔝 [[Back to top|Examples]]
 </td></tr>
 </table>
+
+
+
 
 ***
