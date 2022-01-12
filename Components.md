@@ -18,7 +18,7 @@ This section enumerates Confetory sources by module:
   </tr>
   <tr>
     <td>DynamicSource</td>
-    <td>Determine the actual Source by checking the string prefix</td>
+    <td>Determine the actual source by checking the string prefix or trying different sources</td>
   </tr>
   <tr>
     <td>FileSource</td>
