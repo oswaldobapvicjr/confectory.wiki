@@ -1,4 +1,4 @@
-# ![Confectory logo](https://github.com/oswaldobapvicjr/confectory/blob/master/resources/confectory-logo.svg)
+![Confectory logo](https://github.com/oswaldobapvicjr/confectory/blob/master/resources/confectory-logo.svg)
 
 - [Home](https://github.com/oswaldobapvicjr/confectory/wiki/Home/)
 - [Overview](https://github.com/oswaldobapvicjr/confectory/wiki/Overview/)
@@ -7,3 +7,5 @@
 - [Javadoc](https://github.com/oswaldobapvicjr/confectory/wiki/Javadoc/)
 - [Release notes](https://github.com/oswaldobapvicjr/confectory/wiki/Release-notes/)
 - FAQ
+
+---
