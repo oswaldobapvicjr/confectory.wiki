@@ -286,8 +286,8 @@ System.out.println(config.getString("**.agent[?(@.class=='Agent1')].interval"));
 
 This example demonstrates how to load a YAML document into a `JSONObject`.
 
-| :information_source: Required module  |  confectory-datamapper-snakeyaml  |
-|---------------------------------------|-----------------------------------|
+| :information_source: Required module  |  confectory-datamapper-snakeyaml |
+|---------------------------------------|----------------------------------|
 
 > Suppose you have the following YAML document (person.yaml):
 
@@ -309,8 +309,8 @@ import net.minidev.json.JSONObject;
 import net.obvj.confectory.*;
 ...
 Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
-        .source(new URLSource("http://myserver:8080/config"))
-        .mapper(new XMLToJSONObjectMapper())
+        .source("classpath://person.yaml")) // dynamic source
+        .mapper(new YAMLToJSONObjectMapper())
         .build();
 ````
 
@@ -389,7 +389,7 @@ connection_max = 5000
   dc = "eqdc10"
 ````
 
-1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `JsonNode`, combined with the `YAMLToJSONObjectMapper`:
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `JsonNode`, combined with the `JacksonTOMLToJsonNodeMapper`:
 
 ````java
 import com.fasterxml.jackson.databind.JsonNode;
