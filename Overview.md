@@ -1,4 +1,4 @@
-**Confectory** is a modular framework, designed to hide the complexity of handling multiple configuration files for Java applications in general, providing a **reliable** and **fast** and API for parsing data from different resources in a variety of formats and querying data transparently, using a **unified data query language: JSONPath**.
+Confectory is a modular framework, designed to hide the complexity of handling multiple configuration files for Java applications in general, providing a **reliable** and **fast** API for parsing data from different **Sources** (file or URL) in a variety of formats and querying data transparently, using a **unified data query language**: JSONPath.
 
 ### ![Overview diagram](https://raw.githubusercontent.com/oswaldobapvicjr/confectory/master/resources/confectory-overview1.svg)
 
