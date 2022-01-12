@@ -1,7 +1,7 @@
 - [[Load properties file from classpath|Examples#load-properties-file-from-classpath]]
 - [[Load JSON document from the file system as JSONObject|Examples#Load-json-document-from-the-file-system-as-jsonobject]]
 - [[Load JSON document as POJO using Gson|Examples#Load-json-document-as-pojo-using-gson]]
-- [[Load XML document from URL as JSONObject|Examples#Load-xml-document-from-url-as-jsonobject]]
+- [[Load XML document as JSONObject|Examples#Load-xml-document-as-jsonobject]]
 - [[Load YAML document as JSONObject using SnakeYAML|Examples#Load-yaml-document-as-jsonobject-using-snakeyaml]]
 - [[Load TOML document as JsonNode|Examples#Load-toml-document-as-jsonnode]]
 
@@ -196,7 +196,7 @@ MyBean myBean = config.getBean();
 
 
 
-## Load XML document from URL as JSONObject
+## Load XML document as JSONObject
 
 This example demonstrates how to load an XML document from a URL into a `JSONObject` (json.org reference implementation).
 
