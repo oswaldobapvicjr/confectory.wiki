@@ -61,15 +61,13 @@ This section enumerates Confectory mappers by module:
   <tr>
     <td rowspan="3">confectory-datamapper-lite</td>
     <td>JSONObjectMapper</td>
-    <td>org.json.JSONObject</td>
+    <td rowspan="3">org.json.JSONObject</td>
   </tr>
   <tr>
     <td>XMLToJSONObjectMapper</td>
-    <td>org.json.JSONObject</td>
   </tr>
   <tr>
     <td>PropertiesToJSONObjectMapper</td>
-    <td>org.json.JSONObject</td>
   </tr>
   <tr>
     <td rowspan="2">confectory-datamapper-gson</td>
