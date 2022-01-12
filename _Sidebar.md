@@ -3,9 +3,9 @@
 - **[[Home]]**
 - **[[Overview]]**
 - **[[Examples]]**
-- **[[Components]]**
 - **[[Download]]**
 - **[[Javadoc]]**
 - **[[Release notes]]**
+- **[[Components]]**
 
 ---
