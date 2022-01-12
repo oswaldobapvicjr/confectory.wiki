@@ -33,6 +33,12 @@ Configuration<Properties> config = new ConfigurationBuilder<Properties>()
 System.out.println(config.getString("my-host"));
 ````
 
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
 ***
 
 ## Load JSON document from the file system as JSONObject
@@ -65,6 +71,12 @@ System.out.println(config.getString("$.agents.agent[?(@.class=='Agent1')].interv
 ````java
 JSONObject json = config.getBean();
 ````
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
 
 ***
 
@@ -140,11 +152,23 @@ System.out.println(json.toString(2)); // pretty-printed JSON with indentation fa
 System.out.println(config.getString("**.agent[?(@.class=='Agent1')].interval")); // result: "*/2 * * * *"
 ````
 
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
 ***
 
 ## Load JSON document as POJO using Gson
 
 Coming soon...
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
 
 ***
 
@@ -152,15 +176,34 @@ Coming soon...
 
 Coming soon...
 
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
 ***
 
 ## Load YAML document as POJO using Jackson 2
 
 Coming soon...
 
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
 
 ***
 
 ## Load TOML document as Jackson's JsonNode
 
 Coming soon...
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
+***
