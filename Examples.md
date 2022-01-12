@@ -1,10 +1,10 @@
 - [[Load properties file from classpath|Examples#load-properties-file-from-classpath]]
-- [[Load JSON document from the file system as JSONObject|Load-json-document-from-the-file-system-as-jsonobject]]
-- Load XML document from a URL as JSONObject
-- Load JSON document as POJO using Gson
-- Load YAML document as JSONObject using SnakeYAML
-- Load YAML document as POJO using Jackson 2
-- Load TOML document as Jackson's JsonNode
+- [[Load JSON document from the file system as JSONObject|Examples#Load-json-document-from-the-file-system-as-jsonobject]]
+- [[Load XML document from URL as JSONObject|Examples#Load-xml-document-from-url-as-jsonobject]]
+- [[Load JSON document as POJO using Gson|Examples#Load-json-document-as-pojo-using-gson]]
+- [[Load YAML document as JSONObject using SnakeYAML|Examples#Load-yaml-document-as-jsonobject-using-snakeyaml]]
+- [[Load YAML document as POJO using Jackson 2|Examples#Load-yaml-document-as-pojo-using-jackson-2]]
+- [[Load TOML document as Jackson's JsonNode|Examples#Load-toml-document-as-jacksons-jsonnode]]
 
 ***
 
@@ -66,3 +66,33 @@ System.out.println(config.getString("$.agents.agent[?(@.class=='Agent1')].interv
 JSONObject json = config.getBean();
 ````
 
+***
+
+## Load XML document from URL as JSONObject
+
+Coming soon...
+
+***
+
+## Load JSON document as POJO using Gson
+
+Coming soon...
+
+***
+
+## Load YAML document as JSONObject using SnakeYAML
+
+Coming soon...
+
+***
+
+## Load YAML document as POJO using Jackson 2
+
+Coming soon...
+
+
+***
+
+## Load TOML document as Jackson's JsonNode
+
+Coming soon...
