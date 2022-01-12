@@ -117,7 +117,7 @@ Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
         .build();
 ````
 
-> ⚠️ Because of differences between XML and JSON formats, the document structure may suffer modifications in this transformation.
+> ⚠️ Because of differences between XML and JSON formats, the document structure may suffer modifications in this transformation. Find additional details [here](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/latest/net/obvj/confectory/mapper/XMLToJSONObjectMapper.html).
 
 > ℹ️ The generated JSON object may vary depending on the selected `Mapper` implementation.
 
