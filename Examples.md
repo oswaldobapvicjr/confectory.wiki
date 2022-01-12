@@ -1,0 +1,7 @@
+- Loading Properties file from classpath
+- Loading JSON document from the file system as a JSONObject
+- Loading XML document from a URL as a JSONObject
+- Loading JSON document as POJO using Gson
+- Loading YAML document as JSONObject using SnakeYAML
+- Loading YAML document as POJO using Jackson 2
+- Loading TOML document as Jackson's JsonNode
