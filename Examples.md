@@ -1,4 +1,4 @@
-- [[Load Properties file from classpath|load-properties-file-from-classpath]]
+- [[Load properties file from classpath|#load-properties-file-from-classpath]]
 - Load JSON document from the file system as JSONObject
 - Load XML document from a URL as JSONObject
 - Load JSON document as POJO using Gson
@@ -6,7 +6,7 @@
 - Load YAML document as POJO using Jackson 2
 - Load TOML document as Jackson's JsonNode
 
-## Load Properties file from classpath
+## Load properties file from classpath
 
 This example demonstrates how to load a properties file from the classpath.
 
