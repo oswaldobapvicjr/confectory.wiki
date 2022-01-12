@@ -1,6 +1,6 @@
 ## Sources
 
-This section enumerates Confetory sources by module:
+This section enumerates Confetory sources by module.
 
 <table>
 <thead>
@@ -18,7 +18,7 @@ This section enumerates Confetory sources by module:
   </tr>
   <tr>
     <td>DynamicSource</td>
-    <td>Determine the actual source by checking the prefix or trying different sources</td>
+    <td>Determine the actual source dynamically by checking the string prefix</td>
   </tr>
   <tr>
     <td>FileSource</td>
@@ -38,7 +38,7 @@ This section enumerates Confetory sources by module:
 
 ## Mappers
 
-This section enumerates Confectory mappers by module:
+This section enumerates Confectory mappers by module.
 
 <table>
 <thead>
