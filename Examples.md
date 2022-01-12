@@ -1,4 +1,4 @@
-- [[Load properties file from classpath|#load-properties-file-from-classpath]]
+- [[Load properties file from classpath|Examples#load-properties-file-from-classpath]]
 - Load JSON document from the file system as JSONObject
 - Load XML document from a URL as JSONObject
 - Load JSON document as POJO using Gson
