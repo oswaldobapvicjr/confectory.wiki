@@ -1,6 +1,24 @@
 This page contains links to the Javadoc API Documentation for each module and version.
 
-## Latest release: 1.0.1 <sup>(2022-01)</sup>
+## Latest release: 1.1.0 <sup>(2022-01)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [1.1.0](https://javadoc.io/doc/net.obvj/confectory-core/1.1.0)                     |
+| **confectory-datamapper-lite**          | [1.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/1.1.0)          |
+| **confectory-datamapper-gson**          | [1.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-gson/1.1.0)          |
+| **confectory-datamapper-jackson2-json** | [1.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/1.1.0) |
+| **confectory-datamapper-jackson2-toml** | [1.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-toml/1.1.0) |
+| **confectory-datamapper-jackson2-xml**  | [1.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/1.1.0)  |
+| **confectory-datamapper-jackson2-yaml** | [1.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/1.1.0) |
+| **confectory-datamapper-snakeyaml**     | [1.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/1.1.0)     |
+
+***
+
+<details>
+<summary>Older releases</summary>
+
+## 1.0.1 <sup>(2022-01)</sup>
 
 | Module                                  | Javadoc                                                                            |
 |-----------------------------------------|------------------------------------------------------------------------------------|
@@ -12,9 +30,6 @@ This page contains links to the Javadoc API Documentation for each module and ve
 | **confectory-datamapper-jackson2-yaml** | [1.0.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/1.0.1) |
 
 ***
-
-<details>
-<summary>Older releases</summary>
 
 ## 1.0.0 <sup>(2021-12)</sup> 
 
