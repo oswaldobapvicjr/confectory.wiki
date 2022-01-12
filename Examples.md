@@ -1,7 +1,7 @@
 - [[Load properties file from classpath|Examples#load-properties-file-from-classpath]]
 - [[Load JSON document from the file system as JSONObject|Examples#Load-json-document-from-the-file-system-as-jsonobject]]
-- [[Load XML document from URL as JSONObject|Examples#Load-xml-document-from-url-as-jsonobject]]
 - [[Load JSON document as POJO using Gson|Examples#Load-json-document-as-pojo-using-gson]]
+- [[Load XML document from URL as JSONObject|Examples#Load-xml-document-from-url-as-jsonobject]]
 - [[Load YAML document as JSONObject using SnakeYAML|Examples#Load-yaml-document-as-jsonobject-using-snakeyaml]]
 - [[Load TOML document as Jackson's JsonNode|Examples#Load-toml-document-as-jacksons-jsonnode]]
 
@@ -20,6 +20,14 @@ This example demonstrates how to load a properties file from the classpath.
 | :information_source: Required module  |  confectory-core |
 |---------------------------------------|------------------|
 
+> Suppose you have the following properties file in your classpath (my-app.properties):
+
+````properties
+web.enable=true
+web.host=localhost
+web.port=1910
+````
+
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `java.util.Properties`, combined with the `ClasspathFileSource` and the `PropertiesMapper`:
 
 ````java
@@ -27,7 +35,7 @@ import java.util.Properties;
 import net.obvj.confectory.*;
 ...
 Configuration<Properties> config = new ConfigurationBuilder<Properties>()
-        .source(new ClasspathFileSource("myapp.properties"))
+        .source(new ClasspathFileSource("my-app.properties"))
         .mapper(new PropertiesMapper())
         .build();
 ````
@@ -35,7 +43,9 @@ Configuration<Properties> config = new ConfigurationBuilder<Properties>()
 2. Use the *getters* available in the `Configuration` class to access the loaded properties values by key:
 
 ````java
-System.out.println(config.getString("my-host"));
+System.out.println(config.getBoolean("web.enable")); // result: true
+System.out.println(config.getString("web.host"));    // result: "localhost"
+System.out.println(config.getInteger("web.port"));   // result: 1910
 ````
 
 <table>
@@ -59,6 +69,24 @@ This example demonstrates how to load a JSON document from a local file in the f
 | :information_source: Required module  |  confectory-datamapper-lite |
 |---------------------------------------|-----------------------------|
 
+> Suppose you have the following JSON document in the file system (agents.json):
+
+````json
+{
+  "enabled": true,
+  "agents": [
+    {
+      "class": "Agent1",
+      "interval": "*/2 * * * *"
+    },
+    {
+      "class": "Agent2",
+      "interval": "10s"
+    }
+  ]
+}
+````
+
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `org.json.JSONObject`, combined with the `FileSource` and the `JSONObjectMapper`:
 
 ````java
@@ -74,13 +102,84 @@ Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
 2. Use the *getters* available in the `Configuration` class to access the data using JSONPath expressions:
 
 ````java
-System.out.println(config.getString("$.agents.agent[?(@.class=='Agent1')].interval"));
+System.out.println(config.getString("$.agents[?(@.class=='Agent1')].interval")); // result: "*/2 * * * *"
 ````
 
 3. (Optional) Use the `getBean()` method to access the actual `JSONObject` parsed by this Configuration:
 
 ````java
 JSONObject json = config.getBean();
+````
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
+
+
+
+***
+
+
+
+
+## Load JSON document as POJO using Gson
+
+This example demonstrates how to load a JSON document into a POJO (user-defined object) using Gson as the mapping provider.
+
+| :information_source: Required module  |  confectory-datamapper-gson |
+|---------------------------------------|-----------------------------|
+
+> Suppose you have the following JSON document in your classpath (agents.json):
+
+````json
+{
+  "enabled": true,
+  "agents": [
+    {
+      "class": "Agent1",
+      "interval": "*/2 * * * *"
+    },
+    {
+      "class": "Agent2",
+      "interval": "10s"
+    }
+  ]
+}
+````
+
+> And the following classes:
+
+````java
+public class MyBean {
+    private boolean enabled;
+    private List<Agent> agents;
+    // getters and setters omitted
+}
+...
+class Agent {
+    @SerializedName("class") // com.google.gson.annotations
+    private String clazz;
+    private String interval;
+    // getters and setters omitted
+}
+````
+
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `MyBean`, combined with the `GsonJsonToObjectMapper`:
+
+````java
+Configuration<MyBean> config = new ConfigurationBuilder<MyBean>()
+        .source("classpath://agents.json") // dynamic source
+        .mapper(new GsonJsonToObjectMapper<>(MyBean.class))
+        .build();
+````
+
+2. Use the `getBean()` method available in the `Configuration` class to access the loaded object:
+
+````java
+MyBean myBean = config.getBean();
 ````
 
 <table>
@@ -167,77 +266,6 @@ System.out.println(json.toString(2)); // pretty-printed JSON with indentation fa
 
 ````java
 System.out.println(config.getString("**.agent[?(@.class=='Agent1')].interval")); // result: "*/2 * * * *"
-````
-
-<table>
-<tr><td>
-🔝 [[Back to top|Examples]]
-</td></tr>
-</table>
-
-
-
-
-***
-
-
-
-
-## Load JSON document as POJO using Gson
-
-This example demonstrates how to load a JSON document into a POJO (user-defined object) using Gson as the mapping provider.
-
-| :information_source: Required module  |  confectory-datamapper-gson |
-|---------------------------------------|-----------------------------|
-
-> Suppose you have the following JSON document:
-
-````json
-{
-  "enabled": true,
-  "agents": [
-    {
-      "class": "Agent1",
-      "interval": "*/2 * * * *"
-    },
-    {
-      "class": "Agent2",
-      "interval": "10s"
-    }
-  ]
-}
-````
-
-> And the following classes:
-
-````java
-public class MyBean {
-    private boolean enabled;
-    private List<Agent> agents;
-    // getters and setters omitted
-}
-...
-class Agent {
-    @SerializedName("class") // com.google.gson.annotations
-    private String clazz;
-    private String interval;
-    // getters and setters omitted
-}
-````
-
-1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `MyBean`, combined with the `GsonJsonToObjectMapper`:
-
-````java
-Configuration<MyBean> config = new ConfigurationBuilder<MyBean>()
-        .source("classpath://testfiles/agents.json") // dynamic source
-        .mapper(new GsonJsonToObjectMapper<>(MyBean.class))
-        .build();
-````
-
-2. Use the `getBean()` method available in the `Configuration` class to access the loaded object:
-
-````java
-MyBean myBean = config.getBean();
 ````
 
 <table>
