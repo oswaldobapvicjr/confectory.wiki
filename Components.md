@@ -58,7 +58,7 @@ A Configuration is an object that basically consists of the combination of a dat
 </tbody>
 <table>
 
-
+---
 
 ## Source
 
@@ -69,14 +69,12 @@ There are different implementations available for dedicated purposes, as enumera
 <table>
 <thead>
   <tr>
-    <th>Module</th>
     <th>Source</th>
     <th>Purpose</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td rowspan="5">confectory-core</td>
     <td>ClasspathFileSource</td>
     <td>Load a file resource from the Java classpath</td>
   </tr>
@@ -99,6 +97,7 @@ There are different implementations available for dedicated purposes, as enumera
 </tbody>
 </table>
 
+---
 
 ## Mapper
 
