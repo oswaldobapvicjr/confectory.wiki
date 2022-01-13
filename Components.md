@@ -1,4 +1,67 @@
-## Sources
+## Configuration
+
+A Configuration is basically the combination of a **Source** and a **Mapper** to load data from different media and formats. In addition to this combination, there is a set of auxiliary attributes that may modify the behavior or qualify the output of this loading:
+
+<table>
+<thead>
+  <tr>
+    <th>Attribute</th>
+    <th>Data type</th>
+    <th>Description</th>
+    <th>Mandatory</th>
+    <th>Default value</th>
+   </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>source</td>
+    <td>[[Source|Components#Source]]</td>
+    <td>The source associated with this configuration (see [[Sources|Components#Source]])</td>
+    <td>Yes</td>
+    <td>N/A</td>
+   </tr>
+  <tr>
+    <td>mapper</td>
+    <td>[[Mapper|Components#Mapper]]</td>
+    <td>The mapper associated with this configuration (see [[Sources|Components#Mapper]])</td>
+    <td>Yes</td>
+    <td>N/A</td>
+   </tr>
+  <tr>
+    <td>namespace</td>
+    <td>String</td>
+    <td>The namespace to be assigned to this configuration for identification in a container</td>
+    <td>No</td>
+    <td>{empty}</td>
+   </tr>
+  <tr>
+    <td>precedence</td>
+    <td>int</td>
+    <td>The level of importance of this configuration compared to other ones in the same namespace</td>
+    <td>No</td>
+    <td>0</td>
+   </tr>
+  <tr>
+    <td>optional</td>
+    <td>boolean</td>
+    <td>A flag determining that this configuration source is optional, o no exception will be raised if the
+        source can not be found</td>
+    <td>No</td>
+    <td>false</td>
+   </tr>
+   <tr>
+    <td>lazy</td>
+    <td>boolean</td>
+    <td>A flag determining that the source shall not be loaded until the data is actually needed</td>
+    <td>No</td>
+    <td>false</td>
+   </tr>
+</tbody>
+<table>
+
+
+
+## Source
 
 This section enumerates Confetory sources by module.
 
@@ -36,7 +99,7 @@ This section enumerates Confetory sources by module.
 </table>
 
 
-## Mappers
+## Mapper
 
 This section enumerates Confectory mappers by module.
 
