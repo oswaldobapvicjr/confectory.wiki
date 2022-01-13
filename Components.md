@@ -1,29 +1,29 @@
 ## Configuration
 
-A Configuration is basically the combination of a **Source** and a **Mapper** to load data from different media and formats. In addition to this combination, there is a set of auxiliary attributes that may modify the behavior or qualify the output of this loading:
+A Configuration is an immutable object that consists basically of the combination of a **Source** and a **Mapper** to load data from different media and formats, with a set of auxiliary attributes that may modify the behavior or qualify the output of this loading:
 
 <table>
 <thead>
   <tr>
     <th>Attribute</th>
-    <th>Data type</th>
+    <th>Type</th>
     <th>Description</th>
     <th>Mandatory</th>
-    <th>Default value</th>
+    <th>Default</th>
    </tr>
 </thead>
 <tbody>
   <tr>
     <td>source</td>
     <td>[[Source|Components#Source]]</td>
-    <td>The source associated with this configuration (see [[Sources|Components#Source]])</td>
+    <td>The source associated with this configuration (see [[Source|Components#Source]])</td>
     <td>Yes</td>
     <td>N/A</td>
    </tr>
   <tr>
     <td>mapper</td>
     <td>[[Mapper|Components#Mapper]]</td>
-    <td>The mapper associated with this configuration (see [[Sources|Components#Mapper]])</td>
+    <td>The mapper associated with this configuration (see [[Mapper|Components#Mapper]])</td>
     <td>Yes</td>
     <td>N/A</td>
    </tr>
@@ -44,8 +44,7 @@ A Configuration is basically the combination of a **Source** and a **Mapper** to
   <tr>
     <td>optional</td>
     <td>boolean</td>
-    <td>A flag determining that this configuration source is optional, o no exception will be raised if the
-        source can not be found</td>
+    <td>Marks this configuration as optional, so no exception will be raised if the source can not be found</td>
     <td>No</td>
     <td>false</td>
    </tr>
@@ -63,7 +62,9 @@ A Configuration is basically the combination of a **Source** and a **Mapper** to
 
 ## Source
 
-This section enumerates Confetory sources by module.
+A Source is an object that basically defines the media of a configuration (e.g.: file, URL) and contains built-in logic for data access.
+
+There are different implementations available for dedicated purposes, as enumerated in the following table:
 
 <table>
 <thead>
@@ -101,7 +102,9 @@ This section enumerates Confetory sources by module.
 
 ## Mapper
 
-This section enumerates Confectory mappers by module.
+A Mapper is an object that carries the business logic for parsing the input stream open by the Source and producing the final object, which can be typically an "object container" (such as HashMap or JSON object, for example), or even POJOs (user-defined beans), depending on the selected object.
+
+There are several mappers available for different purposes, as enumerated in the following table:
 
 <table>
 <thead>
