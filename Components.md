@@ -1,6 +1,6 @@
 ## Configuration
 
-A Configuration is an object that basically consists of the combination of a data **Source** and a **Mapper** with the purpose of loading data from different media and formats, and a set of auxiliary attributes that may modify its behavior or qualify its output.
+A Configuration is an object that basically consists of the combination of a data **Source** and a **Mapper** with the purpose of loading data from different media (e.g.: file, URL) and formats (e.g.: JSON, XML, YAML), and a set of auxiliary attributes that may modify its behavior or qualify its output.
 
 <table>
 <thead>
