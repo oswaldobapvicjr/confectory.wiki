@@ -62,7 +62,7 @@ A Configuration is an object that basically consists of the combination of a dat
 
 ## Source
 
-A Source is an object that basically defines the media of a configuration (e.g.: file, URL) and contains built-in logic for data access.
+A Source is an object that basically defines the input (e.g.: file, URL) and contains built-in logic for data access.
 
 There are different implementations available for dedicated purposes, as enumerated in the following table:
 
