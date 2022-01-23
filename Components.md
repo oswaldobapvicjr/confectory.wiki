@@ -140,7 +140,7 @@ There are several mappers available for different purposes, as enumerated in the
   </tr>
   <tr>
     <td rowspan="2">confectory-datamapper-gson</td>
-    <td><b>GsonJsonObjectMapper/<b></td>
+    <td><b>GsonJsonObjectMapper</b></td>
     <td>com.google.gson.JsonObject</td>
   </tr>
   <tr>
