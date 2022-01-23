@@ -14,42 +14,42 @@ A Configuration is an object that basically consists of the combination of a dat
 </thead>
 <tbody>
   <tr>
-    <td>source</td>
+    <td><b>source</b></td>
     <td>[[Source|Components#Source]]</td>
     <td>The source associated with this configuration (see [[Source|Components#Source]])</td>
     <td>Yes</td>
     <td>N/A</td>
    </tr>
   <tr>
-    <td>mapper</td>
+    <td><b>mapper</b></td>
     <td>[[Mapper|Components#Mapper]]</td>
     <td>The mapper associated with this configuration (see [[Mapper|Components#Mapper]])</td>
     <td>Yes</td>
     <td>N/A</td>
    </tr>
   <tr>
-    <td>namespace</td>
+    <td><b>namespace</b></td>
     <td>String</td>
     <td>The namespace to be assigned to this configuration for identification in a container</td>
     <td>No</td>
     <td>{empty}</td>
    </tr>
   <tr>
-    <td>precedence</td>
+    <td><b>precedence</b></td>
     <td>int</td>
     <td>The level of importance of this configuration compared to other ones in the same namespace</td>
     <td>No</td>
     <td>0</td>
    </tr>
   <tr>
-    <td>optional</td>
+    <td><b>optional</b></td>
     <td>boolean</td>
     <td>Marks this configuration as optional, so no exception will be raised if the source can not be found</td>
     <td>No</td>
     <td>false</td>
    </tr>
    <tr>
-    <td>lazy</td>
+    <td><b>lazy</b></td>
     <td>boolean</td>
     <td>A flag determining that the source shall not be loaded until the data is actually needed</td>
     <td>No</td>
@@ -75,23 +75,23 @@ There are different implementations available for dedicated purposes, as enumera
 </thead>
 <tbody>
   <tr>
-    <td>ClasspathFileSource</td>
+    <td><b>ClasspathFileSource</b></td>
     <td>Load a file resource from the Java classpath</td>
   </tr>
   <tr>
-    <td>DynamicSource</td>
+    <td><b>DynamicSource</b></td>
     <td>Determine the actual source dynamically by checking the string prefix</td>
   </tr>
   <tr>
-    <td>FileSource</td>
+    <td><b>FileSource</b></td>
     <td>Load a file from the file system</td>
   </tr>
   <tr>
-    <td>StringSource</td>
+    <td><b>StringSource</b></td>
     <td>Load contens of a string</td>
   </tr>
   <tr>
-    <td>URLSource</td>
+    <td><b>URLSource</b></td>
     <td>Load contents from a URL (local file or Web resource)</td>
   </tr>
 </tbody>
@@ -115,77 +115,81 @@ There are several mappers available for different purposes, as enumerated in the
 </thead>
 <tbody>
   <tr>
-    <td rowspan="2">confectory-core</td>
-    <td>PropertiesMapper</td>
+    <td rowspan="3">confectory-core</td>
+    <td><b>PropertiesMapper</b></td>
     <td>java.util.Properties</td>
   </tr>
   <tr>
-    <td>StringMapper</td>
+    <td><b>PropertiesToObjectMapper&lt;T&gt;</b></td>
+    <td>T (user-defined)</td>
+  </tr>
+  <tr>
+    <td><b>StringMapper</b></td>
     <td>java.util.String</td>
   </tr>
   <tr>
     <td rowspan="3">confectory-datamapper-lite</td>
-    <td>JSONObjectMapper</td>
+    <td><b>JSONObjectMapper</b></td>
     <td rowspan="3">org.json.JSONObject</td>
   </tr>
   <tr>
-    <td>XMLToJSONObjectMapper</td>
+    <td><b>XMLToJSONObjectMapper</b></td>
   </tr>
   <tr>
-    <td>PropertiesToJSONObjectMapper</td>
+    <td><b>PropertiesToJSONObjectMapper</b></td>
   </tr>
   <tr>
     <td rowspan="2">confectory-datamapper-gson</td>
-    <td>GsonJsonObjectMapper</td>
+    <td><b>GsonJsonObjectMapper/<b></td>
     <td>com.google.gson.JsonObject</td>
   </tr>
   <tr>
-    <td>GsonJsonToObjectMapper&lt;T&gt;</td>
-    <td> T (user-defined)</td>
+    <td><b>GsonJsonToObjectMapper&lt;T&gt;</b></td>
+    <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2">confectory-datamapper-jackson2-json</td>
-    <td>JacksonJsonNodeMapper</td>
+    <td><b>JacksonJsonNodeMapper</b></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
   <tr>
-    <td>JacksonJsonToObjectMapper&lt;T&gt;</td>
+    <td><b>JacksonJsonToObjectMapper&lt;T&gt;</b></td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2">confectory-datamapper-jackson2-toml</td>
-    <td>JacksonTOMLToJsonNodeMapper</td>
+    <td><b>JacksonTOMLToJsonNodeMapper</b></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
   <tr>
-    <td>JacksonTOMLToObjectMapper&lt;T&gt;</td>
+    <td><b>JacksonTOMLToObjectMapper&lt;T&gt;</b></td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2">confectory-datamapper-jackson2-xml</td>
-    <td>JacksonXMLToJsonNodeMapper</td>
+    <td><b>JacksonXMLToJsonNodeMapper</b></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
   <tr>
-    <td>JacksonXMLToObjectMapper&lt;T&gt;</td>
+    <td><b>JacksonXMLToObjectMapper&lt;T&gt;</b></td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2">confectory-datamapper-jackson2-yaml</td>
-    <td>JacksonYAMLToJsonNodeMapper</td>
+    <td><b>JacksonYAMLToJsonNodeMapper</b></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
   <tr>
-    <td>JacksonYAMLToObjectMapper&lt;T&gt;</td>
+    <td><b>JacksonYAMLToObjectMapper&lt;T&gt;</b></td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2">confectory-datamapper-snakeyaml</td>
-    <td>YAMLToJSONObjectMapper</td>
+    <td><b>YAMLToJSONObjectMapper</b></td>
     <td>net.minidev.json.JSONObject</td>
   </tr>
   <tr>
-    <td>YAMLToObjectMapper&lt;T&gt;</td>
+    <td><b>YAMLToObjectMapper&lt;T&gt;</b></td>
     <td>T (user-defined)</td>
   </tr>
 </tbody>
