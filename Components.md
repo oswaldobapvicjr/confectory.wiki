@@ -115,7 +115,7 @@ There are several mappers available for different purposes, as enumerated in the
 </thead>
 <tbody>
   <tr>
-    <td rowspan="3">confectory-core</td>
+    <td rowspan="3"><b>confectory-core</b></td>
     <td><b>PropertiesMapper</b></td>
     <td>java.util.Properties</td>
   </tr>
@@ -128,7 +128,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td>java.util.String</td>
   </tr>
   <tr>
-    <td rowspan="3">confectory-datamapper-lite</td>
+    <td rowspan="3"><b>confectory-datamapper-lite</b></td>
     <td><b>JSONObjectMapper</b></td>
     <td rowspan="3">org.json.JSONObject</td>
   </tr>
@@ -139,7 +139,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td><b>PropertiesToJSONObjectMapper</b></td>
   </tr>
   <tr>
-    <td rowspan="2">confectory-datamapper-gson</td>
+    <td rowspan="2"><b>confectory-datamapper-gson</b></td>
     <td><b>GsonJsonObjectMapper</b></td>
     <td>com.google.gson.JsonObject</td>
   </tr>
@@ -148,7 +148,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td>T (user-defined)</td>
   </tr>
   <tr>
-    <td rowspan="2">confectory-datamapper-jackson2-json</td>
+    <td rowspan="2"><b>confectory-datamapper-jackson2-json</b></td>
     <td><b>JacksonJsonNodeMapper</b></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
@@ -157,7 +157,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td>T (user-defined)</td>
   </tr>
   <tr>
-    <td rowspan="2">confectory-datamapper-jackson2-toml</td>
+    <td rowspan="2"><b>confectory-datamapper-jackson2-toml</b></td>
     <td><b>JacksonTOMLToJsonNodeMapper</b></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
@@ -166,7 +166,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td>T (user-defined)</td>
   </tr>
   <tr>
-    <td rowspan="2">confectory-datamapper-jackson2-xml</td>
+    <td rowspan="2"><b>confectory-datamapper-jackson2-xml</b></td>
     <td><b>JacksonXMLToJsonNodeMapper</b></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
@@ -175,7 +175,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td>T (user-defined)</td>
   </tr>
   <tr>
-    <td rowspan="2">confectory-datamapper-jackson2-yaml</td>
+    <td rowspan="2"><b>confectory-datamapper-jackson2-yaml</b></td>
     <td><b>JacksonYAMLToJsonNodeMapper</b></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
@@ -184,7 +184,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td>T (user-defined)</td>
   </tr>
   <tr>
-    <td rowspan="2">confectory-datamapper-snakeyaml</td>
+    <td rowspan="2"><b>confectory-datamapper-snakeyaml</b></td>
     <td><b>YAMLToJSONObjectMapper</b></td>
     <td>net.minidev.json.JSONObject</td>
   </tr>
