@@ -1,4 +1,5 @@
 - [[Load properties file from classpath|Examples#load-properties-file-from-classpath]]
+- [[Load properties file as POJO|Examples#load-properties-file-as-pojo]]
 - [[Load JSON document from the file system as JSONObject|Examples#Load-json-document-from-the-file-system-as-jsonobject]]
 - [[Load JSON document as POJO using Gson|Examples#Load-json-document-as-pojo-using-gson]]
 - [[Load XML document as JSONObject|Examples#Load-xml-document-as-jsonobject]]
@@ -59,6 +60,57 @@ System.out.println(config.getInteger("web.port"));   // result: 1910
 
 ***
 
+
+
+
+## Load properties file as POJO
+
+This example demonstrates how to load a properties file into a POJO (user-defined object).
+
+| :information_source: Required module  |  confectory-core |
+|---------------------------------------|------------------|
+
+> Suppose you have the following properties file in your classpath (my-app.properties):
+
+````properties
+web.host=localhost
+web.port=1910
+````
+
+> And the following class:
+
+````java
+public class MyProperties {
+    @Property("web.enabled") private String host;
+    @Property("web.port") private int port;
+    // getters and setters omitted
+````
+
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `MyProperties`, combined with the `PropertiesToObjectMapper`:
+
+````java
+Configuration<MyProperties> config = new ConfigurationBuilder<MyProperties>()
+        .source(new ClasspathFileSource("my-app.properties"))
+        .mapper(new PropertiesToObjectMapper<>(MyProperties.class))
+        .build();
+````
+
+2. Use the `getBean()` method available in the `Configuration` class to access the loaded object:
+
+````java
+MyProperties myProperties = config.getBean();
+````
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
+
+
+
+***
 
 
 
