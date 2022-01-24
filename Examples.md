@@ -81,7 +81,7 @@ web.port=1910
 
 ````java
 public class MyProperties {
-    @Property("web.enabled") private String host;
+    @Property("web.host") private String host;
     @Property("web.port") private int port;
     // getters and setters omitted
 ````
