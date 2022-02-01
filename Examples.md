@@ -118,8 +118,8 @@ MyProperties myProperties = config.getBean();
 
 This example demonstrates how to load a JSON document from a local file in the file system as a `JSONObject` (json.org reference implementation).
 
-| :information_source: Required module  |  confectory-datamapper-lite |
-|---------------------------------------|-----------------------------|
+| :information_source: Required module  |  confectory-datamapper-json-org |
+|---------------------------------------|---------------------------------|
 
 > Suppose you have the following JSON document in the file system (agents.json):
 
@@ -252,8 +252,8 @@ MyBean myBean = config.getBean();
 
 This example demonstrates how to load an XML document from a URL into a `JSONObject` (json.org reference implementation).
 
-| :information_source: Required module  |  confectory-datamapper-lite |
-|---------------------------------------|-----------------------------|
+| :information_source: Required module  |  confectory-datamapper-json-org |
+|---------------------------------------|---------------------------------|
 
 > Suppose you have the following XML document returned by a URL:
 
@@ -285,7 +285,7 @@ Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
         .build();
 ````
 
-> ⚠️ Because of differences between XML and JSON formats, the document structure may suffer modifications in this transformation. Find additional details [here](https://javadoc.io/doc/net.obvj/confectory-datamapper-lite/latest/net/obvj/confectory/mapper/XMLToJSONObjectMapper.html).
+> ⚠️ Because of differences between XML and JSON formats, the document structure may suffer modifications in this transformation. Find additional details [here](https://javadoc.io/doc/net.obvj/confectory-datamapper-json-org/latest/net/obvj/confectory/mapper/XMLToJSONObjectMapper.html).
 
 > ℹ️ The generated JSON object may vary depending on the selected `Mapper` implementation.
 
