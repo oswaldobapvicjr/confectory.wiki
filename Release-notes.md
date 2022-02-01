@@ -1,3 +1,13 @@
+## 1.2.0 <sup>(2022-02)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=1.2.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory*%20AND%20v:1.2.0)
+
+#### New features/enhancements
+
+- `[#65]` [confectory-core] New PropertiesToObjectMapper
+- `[#66]` Add new method to get raw JSONPath results
+- `[#67]` Module relocation from **datamapper-lite** to **datamapper-json-org**
+
+***
+
 ## 1.1.0 <sup>(2022-01)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=1.1.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory*%20AND%20v:1.1.0)
 
 #### New features/enhancements
