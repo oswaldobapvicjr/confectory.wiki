@@ -128,15 +128,15 @@ There are several mappers available for different purposes, as enumerated in the
     <td>java.util.String</td>
   </tr>
   <tr>
-    <td rowspan="3"><b>confectory-datamapper-lite</b></td>
+    <td rowspan="3"><b>confectory-datamapper-json-org</b></td>
     <td><b>JSONObjectMapper</b></td>
     <td rowspan="3">org.json.JSONObject</td>
   </tr>
   <tr>
-    <td><b>XMLToJSONObjectMapper</b></td>
+    <td><b>PropertiesToJSONObjectMapper</b></td>
   </tr>
   <tr>
-    <td><b>PropertiesToJSONObjectMapper</b></td>
+    <td><b>XMLToJSONObjectMapper</b></td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-gson</b></td>
