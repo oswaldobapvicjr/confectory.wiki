@@ -110,6 +110,7 @@ There are several mappers available for different purposes, as enumerated in the
   <tr>
     <th>Module</th>
     <th>Mapper</th>
+    <th>Input format</th>
     <th>Output type</th>
   </tr>
 </thead>
@@ -117,91 +118,112 @@ There are several mappers available for different purposes, as enumerated in the
   <tr>
     <td rowspan="6"><b>confectory-core</b></td>
     <td><b>PropertiesMapper</b></td>
+    <td>Properties</td>
     <td>java.util.Properties</td>
   </tr>
   <tr>
     <td><b>PropertiesToObjectMapper&lt;T&gt;</b></td>
+    <td>Properties</td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td><b>INIToJSONObjectMapper</b></td>
+    <td>INI</td>
     <td>net.minidev.json.JSONObject</td>
   </tr>
   <tr>
     <td><b>INIToObjectMapper&lt;T&gt;</b></td>
+    <td>INI</td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td><b>JSONObjectMapper</b></td>
+    <td>JSON</td>
     <td>net.minidev.json.JSONObject</td>
   </tr>
   <tr>
     <td><b>StringMapper</b></td>
+    <td>Any</td>
     <td>java.util.String</td>
   </tr>
   <tr>
     <td rowspan="3"><b>confectory-datamapper-json-org</b></td>
     <td><b>JsonOrgJSONObjectMapper</b></td>
+    <td>JSON</td>
     <td rowspan="3">org.json.JSONObject</td>
   </tr>
   <tr>
     <td><b>JsonOrgPropertiesToJSONObjectMapper</b></td>
+    <td>Properties</td>
   </tr>
   <tr>
     <td><b>JsonOrgXMLToJSONObjectMapper</b></td>
+    <td>XML</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-gson</b></td>
     <td><b>GsonJsonObjectMapper</b></td>
+    <td>JSON</td>
     <td>com.google.gson.JsonObject</td>
   </tr>
   <tr>
     <td><b>GsonJsonToObjectMapper&lt;T&gt;</b></td>
+    <td>JSON</td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-json</b></td>
     <td><b>JacksonJsonNodeMapper</b></td>
+    <td>JSON</td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
   <tr>
     <td><b>JacksonJsonToObjectMapper&lt;T&gt;</b></td>
+    <td>JSON</td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-toml</b></td>
     <td><b>JacksonTOMLToJsonNodeMapper</b></td>
+    <td>TOML</td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
   <tr>
     <td><b>JacksonTOMLToObjectMapper&lt;T&gt;</b></td>
+    <td>TOML</td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-xml</b></td>
     <td><b>JacksonXMLToJsonNodeMapper</b></td>
+    <td>XML</td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
   <tr>
     <td><b>JacksonXMLToObjectMapper&lt;T&gt;</b></td>
+    <td>XML</td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-yaml</b></td>
     <td><b>JacksonYAMLToJsonNodeMapper</b></td>
+    <td>YAML</td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
   </tr>
   <tr>
     <td><b>JacksonYAMLToObjectMapper&lt;T&gt;</b></td>
+    <td>YAML</td>
     <td>T (user-defined)</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-snakeyaml</b></td>
     <td><b>YAMLToJSONObjectMapper</b></td>
+    <td>YAML</td>
     <td>net.minidev.json.JSONObject</td>
   </tr>
   <tr>
     <td><b>YAMLToObjectMapper&lt;T&gt;</b></td>
+    <td>YAML</td>
     <td>T (user-defined)</td>
   </tr>
 </tbody>
