@@ -115,7 +115,7 @@ There are several mappers available for different purposes, as enumerated in the
 </thead>
 <tbody>
   <tr>
-    <td rowspan="5"><b>confectory-core</b></td>
+    <td rowspan="6"><b>confectory-core</b></td>
     <td><b>PropertiesMapper</b></td>
     <td>java.util.Properties</td>
   </tr>
@@ -132,19 +132,23 @@ There are several mappers available for different purposes, as enumerated in the
     <td>T (user-defined)</td>
   </tr>
   <tr>
+    <td><b>JSONObjectMapper</b></td>
+    <td>net.minidev.json.JSONObject</td>
+  </tr>
+  <tr>
     <td><b>StringMapper</b></td>
     <td>java.util.String</td>
   </tr>
   <tr>
     <td rowspan="3"><b>confectory-datamapper-json-org</b></td>
-    <td><b>JSONObjectMapper</b></td>
+    <td><b>JsonOrgJSONObjectMapper</b></td>
     <td rowspan="3">org.json.JSONObject</td>
   </tr>
   <tr>
-    <td><b>PropertiesToJSONObjectMapper</b></td>
+    <td><b>JsonOrgPropertiesToJSONObjectMapper</b></td>
   </tr>
   <tr>
-    <td><b>XMLToJSONObjectMapper</b></td>
+    <td><b>JsonOrgXMLToJSONObjectMapper</b></td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-gson</b></td>
