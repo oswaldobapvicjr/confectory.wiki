@@ -116,10 +116,10 @@ MyProperties myProperties = config.getBean();
 
 ## Load JSON document from the file system as JSONObject
 
-This example demonstrates how to load a JSON document from a local file in the file system as a `JSONObject` (json.org reference implementation).
+This example demonstrates how to load a JSON document from a local file in the file system as a `JSONObject` (json-smart implementation).
 
-| :information_source: Required module  |  confectory-datamapper-json-org |
-|---------------------------------------|---------------------------------|
+| :information_source: Required module  |  confectory-core |
+|---------------------------------------|------------------|
 
 > Suppose you have the following JSON document in the file system (agents.json):
 
@@ -139,11 +139,11 @@ This example demonstrates how to load a JSON document from a local file in the f
 }
 ````
 
-1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `org.json.JSONObject`, combined with the `FileSource` and the `JSONObjectMapper`:
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `net.minidev.json.JSONObject`, combined with the `FileSource` and the `JSONObjectMapper`:
 
 ````java
-import org.json.JSONObject;
 import net.obvj.confectory.*;
+import net.minidev.json.JSONObject;
 ...
 Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
         .source(new FileSource("${HOME}/myapp/myconf.json"))
@@ -151,7 +151,7 @@ Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
         .build();
 ````
 
-2. Use the *getters* available in the `Configuration` class to access the data using JSONPath expressions:
+2. Use the *getters* available in the `Configuration` class to access document data using JSONPath expressions:
 
 ````java
 System.out.println(config.getString("$.agents[?(@.class=='Agent1')].interval")); // result: "*/2 * * * *"
@@ -273,7 +273,7 @@ This example demonstrates how to load an XML document from a URL into a `JSONObj
 </conf>
 ````
 
-1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `org.json.JSONObject`, combined with the `URLSource` and the `XMLToJSONObjectMapper`:
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `org.json.JSONObject`, combined with the `URLSource` and the `JsonOrgXMLToJSONObjectMapper`:
 
 ````java
 import org.json.JSONObject;
@@ -281,7 +281,7 @@ import net.obvj.confectory.*;
 ...
 Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
         .source(new URLSource("http://myserver:8080/config"))
-        .mapper(new XMLToJSONObjectMapper())
+        .mapper(new JsonOrgXMLToJSONObjectMapper())
         .build();
 ````
 
@@ -314,7 +314,7 @@ System.out.println(json.toString(2)); // pretty-printed JSON with indentation fa
 }}
 ````
 
-3. Use the *getters* available in the `Configuration` class to access the data using JSONPath expressions:
+3. Use the *getters* available in the `Configuration` class to access document data using JSONPath expressions:
 
 ````java
 System.out.println(config.getString("**.agent[?(@.class=='Agent1')].interval")); // result: "*/2 * * * *"
@@ -395,7 +395,7 @@ System.out.println(json.toJSONString());
 }
 ````
 
-3. Use the *getters* available in the `Configuration` class to access the data using JSONPath expressions:
+3. Use the *getters* available in the `Configuration` class to access document data using JSONPath expressions:
 
 ````java
 System.out.println(config.getString("$.firstName")); // result: "John"
@@ -482,7 +482,7 @@ System.out.println(json.toPrettyString());
 }
 ````
 
-3. Use the *getters* available in the `Configuration` class to access the data using JSONPath expressions:
+3. Use the *getters* available in the `Configuration` class to access document data using JSONPath expressions:
 
 ````java
 System.out.println(config.getString("$.servers.alpha.ip"));   // result: "10.0.0.1"
