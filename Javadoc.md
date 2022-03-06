@@ -1,5 +1,23 @@
 This page contains links to the Javadoc API Documentation for each module and version.
 
+## Latest release: 2.0.0 <sup>(2022-03)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [2.0.0](https://javadoc.io/doc/net.obvj/confectory-core/2.0.0)                     |
+| **confectory-datamapper-json-org**      | [2.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-json-org/2.0.0)      |
+| **confectory-datamapper-gson**          | [2.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-gson/2.0.0)          |
+| **confectory-datamapper-jackson2-json** | [2.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/2.0.0) |
+| **confectory-datamapper-jackson2-toml** | [2.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-toml/2.0.0) |
+| **confectory-datamapper-jackson2-xml**  | [2.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/2.0.0)  |
+| **confectory-datamapper-jackson2-yaml** | [2.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/2.0.0) |
+| **confectory-datamapper-snakeyaml**     | [2.0.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/2.0.0)     |
+
+***
+
+<details>
+<summary>Older releases</summary>
+
 ## Latest release: 1.2.0 <sup>(2022-02)</sup>
 
 | Module                                  | Javadoc                                                                            |
@@ -14,9 +32,6 @@ This page contains links to the Javadoc API Documentation for each module and ve
 | **confectory-datamapper-snakeyaml**     | [1.2.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/1.2.0)     |
 
 ***
-
-<details>
-<summary>Older releases</summary>
 
 ## 1.1.0 <sup>(2022-01)</sup>
 
