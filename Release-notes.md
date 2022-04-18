@@ -1,3 +1,17 @@
+## 2.1.0 <sup>(2022-04)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.1.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.1.0)
+
+#### New features/enhancements
+
+- `[#19]` **[confectory-core]** New PropertiesConfigurationMerger
+- `[#20]` **[confectory-core]** New JSONObjectConfigurationMerger
+
+#### Security fixes
+
+- `[#76]` **[confectory-core]** Upgrade `org.slf4j:slf4j-api` from 1.7.35 to 1.7.36
+- `[#78]` **[confectory-datamapper-jackson2-\*]** Upgrade to Jackson 2.13.2.2
+
+***
+
 ## 2.0.0 <sup>(2022-03)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.0.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.0.0)
 
 #### New features/enhancements
