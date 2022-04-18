@@ -1,6 +1,24 @@
 This page contains links to the Javadoc API Documentation for each module and version.
 
-## Latest release: 2.0.0 <sup>(2022-03)</sup>
+## Latest release: 2.1.0 <sup>(2022-04)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [2.1.0](https://javadoc.io/doc/net.obvj/confectory-core/2.1.0)                     |
+| **confectory-datamapper-json-org**      | [2.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-json-org/2.1.0)      |
+| **confectory-datamapper-gson**          | [2.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-gson/2.1.0)          |
+| **confectory-datamapper-jackson2-json** | [2.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/2.1.0) |
+| **confectory-datamapper-jackson2-toml** | [2.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-toml/2.1.0) |
+| **confectory-datamapper-jackson2-xml**  | [2.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/2.1.0)  |
+| **confectory-datamapper-jackson2-yaml** | [2.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/2.1.0) |
+| **confectory-datamapper-snakeyaml**     | [2.1.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/2.1.0)     |
+
+***
+
+<details>
+<summary>Older releases</summary>
+
+## 2.0.0 <sup>(2022-03)</sup>
 
 | Module                                  | Javadoc                                                                            |
 |-----------------------------------------|------------------------------------------------------------------------------------|
@@ -15,10 +33,7 @@ This page contains links to the Javadoc API Documentation for each module and ve
 
 ***
 
-<details>
-<summary>Older releases</summary>
-
-## Latest release: 1.2.0 <sup>(2022-02)</sup>
+## 1.2.0 <sup>(2022-02)</sup>
 
 | Module                                  | Javadoc                                                                            |
 |-----------------------------------------|------------------------------------------------------------------------------------|
