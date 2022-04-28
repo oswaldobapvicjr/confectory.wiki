@@ -33,6 +33,26 @@ port=8080
 
 ## XML
 
+A structured and standardized language, designed for flexibility and interoperability on World Wide Web. Among other features, it supports schemas for data validation, custom type creation, namespaces to avoid element collisions, and comments as well.
+
+The format is still widely used but already considered too complex and verbose, increasing storage capacity and bandwidth needs, compared to other formats.
+
+````xml
+<!-- Comment line -->
+<application>
+  <layers>
+    <layer name="database">
+      <server>10.110.1.12</server>
+      <port>1910</port>
+    </layer>
+    <layer name="web">
+      <server>10.110.1.24</server>
+      <port>8080</port>
+    </layer>
+  <layers>
+</application>
+````
+
 ## JSON
 
 ## YAML
