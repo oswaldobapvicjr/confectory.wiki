@@ -49,7 +49,7 @@ The format is still widely used but already considered too complex and verbose, 
       <server>10.110.1.24</server>
       <port>8080</port>
     </layer>
-  <layers>
+  </layers>
 </application>
 ````
 
