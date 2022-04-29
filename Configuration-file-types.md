@@ -80,7 +80,37 @@ However, a potential disadvantage to using JSON for configuration is that it doe
 
 ## YAML Ain't Markup Language (YAML)
 
+YAML is a data serialization format designed around the common native structures of modern agile programming languages, aiming for human readability while still supporting complex data structures for robust applications.
+
+````yaml
+# Comment line
+layers:
+  database:
+    server: 10.110.1.12  # in-line comment
+    ports:
+    - 1910
+    - 1911
+  web:
+    server: 10.110.1.24
+    ports:
+    - 8080
+    - 8081
+````
+
 ## Tom's Obvious Minimal Language (TOML)
 
 TOML is a standardized format that aims to be a minimal configuration file format that prioritizes human readability, supporting key/value pairs, arrays, tables, numbers, booleans, dates, multi-line strings, and comments.
 
+The syntax is intentionally very simple. It looks a lot like INI files, with the advantage that it has a proper specification, Unlike YAML, indentation in TOML is purely cosmetic and, unlike JSON, it supports comments.
+
+````toml
+[layers]
+
+  [layers.database] # Indentation (tabs and/or spaces) is allowed but not required
+  server = "10.110.1.12"
+  ports = [ 1910, 1911 ]
+
+  [layerss.web]
+  server = "10.110.1.24"
+  ports =  [ 8080, 8081 ]
+````
