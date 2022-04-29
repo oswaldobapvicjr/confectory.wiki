@@ -1,8 +1,8 @@
-There is a great variety of file types to store application configuration data, each one with particular features, advantages, and disadvantages.
+There is a great variety of file types to store application configuration data, each one with specific features, advantages, and disadvantages.
 
 Some applications use **binary formats**, typically for speed and size optimization, or simply for the purpose of data obfuscation.
 
-**Text-based formats**, on the other hand, may provide more usability and interoperability, with the most popular file types being **.properties**, **.ini**, **.xml**, **.json**, **.yaml/.yml**, and **.toml**.
+**Text-based formats**, on the other hand, may provide more usability and interoperability, with the most popular file types being Properties, INI, XML, JSON, YAML, and TOML.
 
 ## Properties
 
@@ -16,11 +16,11 @@ database.host=10.110.1.12
 database.port=1910
 ````
 
-There are a few disadvantages to using Properties files on more robust configuration scenarios since all values are simple strings and the format dons not support arrays or more complex data structures.
+There are a few disadvantages to using Properties files on more robust configuration scenarios since all values are simple strings and the format does not support arrays or more complex data structures.
 
 ## Initialization file (INI)
 
-Although not standardized, the INI format is similar to Properties, with an additional feature that the key/value pairs can be organized into sections, still keeping the format simple and human-readable. It also supports comment lines (starting with either the `#` or `!` sign) and middle spaces in the key part.
+Although not standardized, the INI format is like Properties, with an additional feature that the key/value pairs can be organized into sections, still keeping the format simple and human-readable. It also supports comment lines (starting with either the `#` or `!` sign) and middle spaces in the key part.
 
 ````ini
 # Comment line
