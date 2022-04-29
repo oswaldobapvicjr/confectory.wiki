@@ -16,7 +16,9 @@ database.host=10.110.1.12
 database.port=1910
 ````
 
-## INI
+There are a few disadvantages to using Properties files on more robust configuration scenarios since all values are simple strings and the format dons not support arrays or more complex data structures.
+
+## Initialization file (INI)
 
 Although not standardized, the INI format is similar to Properties, with an additional feature that the key/value pairs can be organized into sections, still keeping the format simple and human-readable. It also supports comment lines (starting with either the `#` or `!` sign) and middle spaces in the key part.
 
@@ -31,11 +33,11 @@ server=10.110.1.24
 port=8080
 ````
 
-## XML
+A disadvantage of the INI format is the lack of standardization, with features that vary depending on the selected provider.
+
+## Extensible Markup Language (XML)
 
 A structured and standardized language, designed for simplicity, generality, and interoperability across the World Wide Web. Among other features, it supports schemas for data interpretation and validation, custom type creation, and namespaces to avoid element collisions. The contents of an XML document are organized hierarchically through elements and attributes, and the language supports comments as well.
-
-The format is still widely used but already considered too complex and verbose, increasing storage capacity and bandwidth needs, compared to other formats.
 
 ````xml
 <!-- Comment line -->
@@ -53,9 +55,32 @@ The format is still widely used but already considered too complex and verbose, 
 </application>
 ````
 
-## JSON
+The format is still widely used but already considered too complex and verbose, increasing storage capacity and bandwidth needs, compared to other formats.
 
-## YAML
+## JavaScript Object Notation (JSON)
 
-## TOML
+JSON is a popular and lightweight text format based on the JavaScript language that is easy for machines to parse and generate. Data in a JSON document is organized as a collection of key/value pairs, where the value part can be either strings, numbers, booleans, arrays, or even other objects. The structure is much simpler and less verbose than XML and the format became even more popular with the increasing adoption of RESTful Web Services and microservices.
+
+````json
+{
+  "layers": {
+    "database": {
+      "server": "10.110.1.12",
+      "ports": [1910, 1911]
+    },
+    "web": {
+      "server": "10.110.1.24",
+      "ports": [8080, 8081]
+    }
+  }
+}
+````
+
+However, a potential disadvantage to using JSON for configuration is that it does not support comments.
+
+## YAML Ain't Markup Language (YAML)
+
+## Tom's Obvious Minimal Language (TOML)
+
+TOML is a standardized format that aims to be a minimal configuration file format that prioritizes human readability, supporting key/value pairs, arrays, tables, numbers, booleans, dates, multi-line strings, and comments.
 
