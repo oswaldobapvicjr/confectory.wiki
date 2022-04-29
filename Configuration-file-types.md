@@ -2,7 +2,7 @@ There is a great variety of file types to store application configuration data, 
 
 Some applications use **binary formats**, typically for speed and size optimization, or simply for the purpose of data obfuscation.
 
-**Text-based formats**, on the other hand, may provide more usability and interoperability/portability, with the most popular file types being **.properties**, **.ini**, **.xml**, **.json**, **.yaml/.yml**, and **.toml**.
+**Text-based formats**, on the other hand, may provide more usability and interoperability, with the most popular file types being **.properties**, **.ini**, **.xml**, **.json**, **.yaml/.yml**, and **.toml**.
 
 ## Properties
 
@@ -33,7 +33,7 @@ port=8080
 
 ## XML
 
-A structured and standardized language, designed for flexibility and interoperability on World Wide Web. Among other features, it supports schemas for data validation, custom type creation, namespaces to avoid element collisions, and comments as well.
+A structured and standardized language, designed for simplicity, generality, and interoperability across the World Wide Web. Among other features, it supports schemas for data interpretation and validation, custom type creation, and namespaces to avoid element collisions. The contents of an XML document are organized hierarchically through elements and attributes, and the language supports comments as well.
 
 The format is still widely used but already considered too complex and verbose, increasing storage capacity and bandwidth needs, compared to other formats.
 
