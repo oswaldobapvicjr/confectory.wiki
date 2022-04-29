@@ -101,7 +101,7 @@ layers:
 
 TOML is a standardized format that aims to be a minimal configuration file format that prioritizes human readability, supporting key/value pairs, arrays, tables, numbers, booleans, dates, multi-line strings, and comments.
 
-The syntax is intentionally very simple. It looks a lot like INI files, with the advantage that it has a proper specification, Unlike YAML, indentation in TOML is purely cosmetic and, unlike JSON, it supports comments.
+The syntax is intentionally very simple. It looks a lot like INI files, with the advantage that it has a proper specification. Unlike YAML, indentation in TOML is purely cosmetic. And, unlike JSON, it supports comments.
 
 ````toml
 [layers]
