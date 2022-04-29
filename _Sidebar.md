@@ -1,5 +1,5 @@
 ---
-# ![Confectory logo](https://github.com/oswaldobapvicjr/confectory/blob/master/resources/confectory-logo.svg)
+![Confectory logo](https://github.com/oswaldobapvicjr/confectory/blob/master/resources/confectory-logo.svg)
 
 #### Project information
 
