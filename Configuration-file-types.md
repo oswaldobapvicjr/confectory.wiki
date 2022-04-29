@@ -80,9 +80,10 @@ However, a potential disadvantage to using JSON for configuration is that it doe
 
 ## YAML Ain't Markup Language (YAML)
 
-YAML is a data serialization format designed around the common native structures of modern agile programming languages, aiming for human readability while still supporting complex data structures for robust applications.
+YAML is a data serialization format designed around the common native structures of modern agile programming languages, aiming for human readability with an intuitive visual structure based on indentation, still supporting complex data structures for robust applications. The format is considered extremely expressive and compact for holding configuration data. And it also accepts comments.
 
 ````yaml
+---
 # Comment line
 layers:
   database:
@@ -97,9 +98,11 @@ layers:
     - 8081
 ````
 
+The major drawback to YAML is that, due to its requirement on indentation, it is easy to get confused by tabs and spaces, leading to syntax and validation errors, specially writing large files manually. Also, YAML documents do not support minification (a process of removing tabs and spaces typically applied on XML and JSON for storage and/or bandwidth optimization).
+
 ## Tom's Obvious Minimal Language (TOML)
 
-TOML is a standardized format that aims to be a minimal configuration file format that prioritizes human readability, supporting key/value pairs, arrays, tables, numbers, booleans, dates, multi-line strings, and comments.
+TOML is a standardized format that prioritizes human readability. It supports key/value pairs, arrays, tables, numbers, booleans, dates, multi-line strings, and comments.
 
 The syntax is intentionally very simple. It looks a lot like INI files, with the advantage that it has a proper specification. Unlike YAML, indentation in TOML is purely cosmetic. And, unlike JSON, it supports comments.
 
@@ -110,7 +113,21 @@ The syntax is intentionally very simple. It looks a lot like INI files, with the
   server = "10.110.1.12"
   ports = [ 1910, 1911 ]
 
-  [layerss.web]
+  [layers.web]
   server = "10.110.1.24"
   ports =  [ 8080, 8081 ]
 ````
+
+TOML is backward-compatible with INI, so INI files can be parsed as valid TOML documents.
+
+## General comparison
+
+| Characteristic          | Properties | INI     | XML     | JSON    | YAML    | TOML    |
+|-------------------------|:----------:|:-------:|:-------:|:-------:|:-------:|:-------:|
+| Human-readable          | &#9745;    | &#9745; | &#9745; | &#9745; | &#9745; | &#9745; |
+| Standardized            | &#9745;    | --      | &#9745; | &#9745; | &#9745; | &#9745; |
+| Strongly typed          | --         | --      | &#9745; | &#9745; | &#9745; | &#9745; |
+| Allows comments         | &#9745;    | &#9745; | &#9745; | --      | &#9745; | &#9745; |
+| Allows arrays/sequences | --         | --      | &#9745; | &#9745; | &#9745; | &#9745; |
+| Allows complex objects  | --         | --      | &#9745; | &#9745; | &#9745; | --      |
+| Allows minification     | --         | &#9745; | &#9745; | &#9745; | --      | --      |
