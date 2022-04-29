@@ -7,5 +7,7 @@
 - **[[Javadoc]]**
 - **[[Release notes]]**
 - **[[Components]]**
+### Appendix
+- **[[Configuration file types]]**
 
 ---
