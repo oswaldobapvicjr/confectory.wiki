@@ -125,9 +125,9 @@ TOML is backward-compatible with INI, so INI files can be parsed as valid TOML d
 | Characteristic          | Properties | INI     | XML     | JSON    | YAML    | TOML    |
 |-------------------------|:----------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 | Human-readable          | &#9745;    | &#9745; | &#9745; | &#9745; | &#9745; | &#9745; |
-| Standardized            | &#9745;    | --      | &#9745; | &#9745; | &#9745; | &#9745; |
+| Standardized            | --         | --      | &#9745; | &#9745; | &#9745; | &#9745; |
 | Strongly typed          | --         | --      | &#9745; | &#9745; | &#9745; | &#9745; |
 | Allows comments         | &#9745;    | &#9745; | &#9745; | --      | &#9745; | &#9745; |
 | Allows arrays/sequences | --         | --      | &#9745; | &#9745; | &#9745; | &#9745; |
 | Allows complex objects  | --         | --      | &#9745; | &#9745; | &#9745; | --      |
-| Allows minification     | --         | &#9745; | &#9745; | &#9745; | --      | --      |
+| Allows minification     | --         | --      | &#9745; | &#9745; | --      | --      |
