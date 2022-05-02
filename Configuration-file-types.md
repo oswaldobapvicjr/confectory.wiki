@@ -104,7 +104,7 @@ The major drawback to YAML is that, due to its requirement on indentation, it is
 
 TOML is a standardized format that prioritizes human readability. It supports key/value pairs, arrays, tables, numbers, booleans, dates, multi-line strings, and comments.
 
-The syntax is intentionally very simple. It looks a lot like INI files, with the advantage that it has a proper specification. Unlike YAML, indentation in TOML is purely cosmetic. And, unlike JSON, it supports comments.
+The syntax is intentionally very simple. It looks a lot like INI files, with the advantage that it is strongly typed and has a proper specification. Unlike YAML, indentation in TOML is purely cosmetic. And, unlike JSON, it supports comments.
 
 ````toml
 [layers]
