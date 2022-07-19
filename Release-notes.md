@@ -1,3 +1,20 @@
+## 2.2.0 <sup>(2022-07)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.2.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.2.0)
+
+#### New features/enhancements
+
+- `[#80]` **[confectory-core]** Make JSON ConfigurationMerger generic for additional providers
+- `[#81]` **[confectory-datamapper-gson]** New JSON ConfigurationMerger bridge for the Gson provider
+- `[#82]` **[confectory-datamapper-json-org]** New JSON ConfigurationMerger bridge for the json.org provider
+- `[#83]` **[confectory-datamapper-jackson2-\*]** New JSON ConfigurationMerger bridge for the Jackson provider
+- `[#86]` **[confectory-core]** New method `Configuration.merge(other)`
+
+#### Security fixes
+
+- `[#79]` **[confectory-datamapper-jackson2-\*]** Upgrade to Jackson 2.13.3
+- `[#88]` **[confectory-core]** Upgrade to Performetrics 2.3.0
+
+***
+
 ## 2.1.0 <sup>(2022-04)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.1.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.1.0)
 
 #### New features/enhancements
