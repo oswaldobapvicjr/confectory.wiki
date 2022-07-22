@@ -8,3 +8,4 @@ Confectory is a modular framework, designed to hide the complexity of handling m
 - Data query using either **JSONPath** or user-defined beans
 - Support for the **best JSON providers** available in the community (e.g.: Jackson, GSON)
 - Accept multiple source configuration **formats** (e.g.: Properties, XML, JSON, YAML, or TOML) and define precedence levels for each one
+- **Merge** configuration data from different sources
