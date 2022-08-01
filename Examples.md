@@ -5,6 +5,7 @@
 - [[Load XML document as JSONObject|Examples#Load-xml-document-as-jsonobject]]
 - [[Load YAML document as JSONObject using SnakeYAML|Examples#Load-yaml-document-as-jsonobject-using-snakeyaml]]
 - [[Load TOML document as JsonNode|Examples#Load-toml-document-as-jsonnode]]
+- [[Merge two YAML files|Examples#Merge-two-yaml-documents]]
 
 
 
@@ -111,6 +112,7 @@ MyProperties myProperties = config.getBean();
 
 
 ***
+
 
 
 
@@ -487,6 +489,88 @@ System.out.println(json.toPrettyString());
 ````java
 System.out.println(config.getString("$.servers.alpha.ip"));   // result: "10.0.0.1"
 System.out.println(config.getInteger("$.database.ports[0]")); // result: 8001
+````
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
+
+
+
+***
+
+
+
+
+## Merge two YAML files
+
+This example demonstrates how to merge two YAML configuration sources.
+
+| :information_source: Required module  | confectory-datamapper-snakeyaml |
+|---------------------------------------|---------------------------------|
+
+> Suppose you have the following files:
+>
+>  - **config1.yaml** (to have higher precedence)
+>
+>    ````yaml
+>    agents:
+>    - class: Agent1
+>      interval: 1 minute
+>    - class: Agent2
+>      interval: 2 minutes
+>    ````
+>
+>  - **config2.yaml** (to have lower precedence)
+>
+>    ````yaml
+>    agents:
+>    - class: Agent2
+>      interval: 2 hours
+>    - class: Agent3
+>      interval: 3 minutes
+>    ````
+
+
+
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` for `config1.yaml`:
+
+````java
+Configuration<JSONObject> config1 = Configuration.<JSONObject>builder()
+        .source("classpath://config1.yaml")
+        .mapper(new YAMLToJSONObjectMapper())
+        .precedence(9)
+        .build();
+````
+
+2. Now buildanother `Configuration` for the second file with a lower precedence number:
+
+````java
+Configuration<JSONObject> config2 = Configuration.<JSONObject>builder()
+        .source("classpath://config2.yaml")
+        .mapper(new YAMLToJSONObjectMapper())
+        .precedence(1)
+        .build();
+````
+
+3. Merge both `Configuration` objects, defining a distinct key `class` to identify each object in the `agents` list:
+
+````java
+Configuration<JSONObject> merged = config1.merge(config2,
+                JsonMergeOption.distinctKey("class", "$.agents"));
+````
+
+> ℹ️ The `merge` method accepts an arbitrary number of merge options.
+
+3. Use the *getters* to access document data using JSONPath expressions:
+
+````java
+config.getString("$.agents[?(@.class=='Agent1')].interval"); // "1 minute"  (config1.yaml, precedence 9)
+config.getString("$.agents[?(@.class=='Agent2')].interval"); // "2 minutes" (config1.yaml, precedence 9)
+config.getString("$.agents[?(@.class=='Agent3')].interval"); // "3 minutes" (config2.yaml, precedence 1)
 ````
 
 <table>
