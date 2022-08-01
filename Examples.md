@@ -5,7 +5,7 @@
 - [[Load XML document as JSONObject|Examples#Load-xml-document-as-jsonobject]]
 - [[Load YAML document as JSONObject using SnakeYAML|Examples#Load-yaml-document-as-jsonobject-using-snakeyaml]]
 - [[Load TOML document as JsonNode|Examples#Load-toml-document-as-jsonnode]]
-- [[Merge two YAML files|Examples#Merge-two-yaml-documents]]
+- [[Merge two YAML files|Examples#Merge-two-yaml-files]]
 
 
 
@@ -23,12 +23,12 @@ This example demonstrates how to load a properties file from the classpath.
 |---------------------------------------|------------------|
 
 > Suppose you have the following properties file in your classpath (my-app.properties):
-
-````properties
-web.enable=true
-web.host=localhost
-web.port=1910
-````
+>
+> ````properties
+> web.enable=true
+> web.host=localhost
+> web.port=1910
+> ````
 
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `java.util.Properties`, combined with the `ClasspathFileSource` and the `PropertiesMapper`:
 
@@ -72,20 +72,20 @@ This example demonstrates how to load a properties file into a POJO (user-define
 |---------------------------------------|------------------|
 
 > Suppose you have the following properties file in your classpath (my-app.properties):
-
-````properties
-web.host=localhost
-web.port=1910
-````
-
+>
+> ````properties
+> web.host=localhost
+> web.port=1910
+> ````
+>
 > And the following class:
-
-````java
-public class MyProperties {
-    @Property("web.host") private String host;
-    @Property("web.port") private int port;
-    // getters and setters omitted
-````
+>
+> ````java
+> public class MyProperties {
+>     @Property("web.host") private String host;
+>     @Property("web.port") private int port;
+>    // getters and setters omitted
+> ````
 
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `MyProperties`, combined with the `PropertiesToObjectMapper`:
 
@@ -124,22 +124,22 @@ This example demonstrates how to load a JSON document from a local file in the f
 |---------------------------------------|------------------|
 
 > Suppose you have the following JSON document in the file system (agents.json):
-
-````json
-{
-  "enabled": true,
-  "agents": [
-    {
-      "class": "Agent1",
-      "interval": "*/2 * * * *"
-    },
-    {
-      "class": "Agent2",
-      "interval": "10s"
-    }
-  ]
-}
-````
+>
+> ````json
+> {
+>   "enabled": true,
+>   "agents": [
+>     {
+>       "class": "Agent1",
+>       "interval": "*/2 * * * *"
+>     },
+>     {
+>       "class": "Agent2",
+>       "interval": "10s"
+>     }
+>   ]
+> }
+> ````
 
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `net.minidev.json.JSONObject`, combined with the `FileSource` and the `JSONObjectMapper`:
 
@@ -187,39 +187,39 @@ This example demonstrates how to load a JSON document into a POJO (user-defined 
 |---------------------------------------|-----------------------------|
 
 > Suppose you have the following JSON document in your classpath (agents.json):
-
-````json
-{
-  "enabled": true,
-  "agents": [
-    {
-      "class": "Agent1",
-      "interval": "*/2 * * * *"
-    },
-    {
-      "class": "Agent2",
-      "interval": "10s"
-    }
-  ]
-}
-````
-
+>
+> ````json
+> {
+>   "enabled": true,
+>   "agents": [
+>     {
+>       "class": "Agent1",
+>       "interval": "*/2 * * * *"
+>     },
+>     {
+>       "class": "Agent2",
+>       "interval": "10s"
+>     }
+>   ]
+> }
+> ````
+>
 > And the following classes:
-
-````java
-public class MyBean {
-    private boolean enabled;
-    private List<Agent> agents;
-    // getters and setters omitted
-}
-...
-class Agent {
-    @SerializedName("class") // com.google.gson.annotations
-    private String clazz;
-    private String interval;
-    // getters and setters omitted
-}
-````
+>
+> ````java
+> public class MyBean {
+>     private boolean enabled;
+>     private List<Agent> agents;
+>     // getters and setters omitted
+> }
+> ...
+> class Agent {
+>     @SerializedName("class") // com.google.gson.annotations
+>     private String clazz;
+>     private String interval;
+>     // getters and setters omitted
+> }
+> ````
 
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `MyBean`, combined with the `GsonJsonToObjectMapper`:
 
@@ -258,22 +258,22 @@ This example demonstrates how to load an XML document from a URL into a `JSONObj
 |---------------------------------------|---------------------------------|
 
 > Suppose you have the following XML document returned by a URL:
-
-````xml
-<conf>
-    <enabled>true</enabled>
-    <agents>
-        <agent>
-            <class>Agent1</class>
-            <interval>*/2 * * * *</interval>
-        </agent>
-        <agent>
-            <class>Agent2</class>
-            <interval>10s</interval>
-        </agent>
-    </agents>
-</conf>
-````
+>
+> ````xml
+> <conf>
+>     <enabled>true</enabled>
+>     <agents>
+>         <agent>
+>             <class>Agent1</class>
+>             <interval>*/2 * * * *</interval>
+>         </agent>
+>         <agent>
+>             <class>Agent2</class>
+>             <interval>10s</interval>
+>         </agent>
+>     </agents>
+> </conf>
+> ````
 
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `org.json.JSONObject`, combined with the `URLSource` and the `JsonOrgXMLToJSONObjectMapper`:
 
@@ -298,23 +298,23 @@ JSONObject json = config.getBean();
 System.out.println(json.toString(2)); // pretty-printed JSON with indentation factor of 2
 ````
 
-> The JSON generated by this configuration will be as follows:
-
-````json
-{"conf": {
-  "enabled": true,
-  "agents": {"agent": [
-    {
-      "class": "Agent1",
-      "interval": "*/2 * * * *"
-    },
-    {
-      "class": "Agent2",
-      "interval": "10s"
-    }
-  ]}
-}}
-````
+> 💡 The JSON generated by this configuration will be as follows:
+>
+> ````json
+> {"conf": {
+>   "enabled": true,
+>   "agents": {"agent": [
+>     {
+>       "class": "Agent1",
+>       "interval": "*/2 * * * *"
+>     },
+>     {
+>       "class": "Agent2",
+>       "interval": "10s"
+>     }
+>   ]}
+> }}
+> ````
 
 3. Use the *getters* available in the `Configuration` class to access document data using JSONPath expressions:
 
@@ -344,17 +344,17 @@ This example demonstrates how to load a YAML document into a `JSONObject`.
 |---------------------------------------|----------------------------------|
 
 > Suppose you have the following YAML document (person.yaml):
-
-````yaml
-firstName: John
-lastName: Doe
-age: 31
-contactDetails:
-   - type: mobile
-     number: 123456789
-   - type: landline
-     number: 456786868
-````
+>
+> ````yaml
+> firstName: John
+> lastName: Doe
+> age: 31
+> contactDetails:
+>    - type: mobile
+>      number: 123456789
+>    - type: landline
+>      number: 456786868
+> ````
 
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `net.minidev.json.JSONObject` (json-smart implementation), combined with the `YAMLToJSONObjectMapper`:
 
@@ -377,25 +377,25 @@ JSONObject json = config.getBean();
 System.out.println(json.toJSONString());
 ````
 
-> The JSON generated by this configuration will be as follows:
-
-````json
-{
-  "firstName": "John",
-  "lastName": "Doe",
-  "contactDetails": [
-    {
-      "type": "mobile",
-      "number": 123456789
-    },
-    {
-      "type": "landline",
-      "number": 456786868
-    }
-  ],
-  "age": 31,
-}
-````
+> 💡 The JSON generated by this configuration will be as follows:
+>
+> ````json
+> {
+>   "firstName": "John",
+>   "lastName": "Doe",
+>   "contactDetails": [
+>     {
+>       "type": "mobile",
+>       "number": 123456789
+>     },
+>     {
+>       "type": "landline",
+>       "number": 456786868
+>     }
+>   ],
+>   "age": 31,
+> }
+> ````
 
 3. Use the *getters* available in the `Configuration` class to access document data using JSONPath expressions:
 
@@ -426,22 +426,22 @@ This example demonstrates how to load a TOML document into Jackson's `JsonNode` 
 |---------------------------------------|--------------------------------------|
 
 > Suppose you have the following TOML document (application.toml):
-
-````toml
-[database]
-server = "192.168.1.1"
-ports = [ 8001, 8001, 8002 ]
-connection_max = 5000
-
-[servers]
-  [servers.alpha]
-  ip = "10.0.0.1"
-  dc = "eqdc10"
-
-  [servers.beta]
-  ip = "10.0.0.2"
-  dc = "eqdc10"
-````
+>
+> ````toml
+> [database]
+> server = "192.168.1.1"
+> ports = [ 8001, 8001, 8002 ]
+> connection_max = 5000
+> 
+> [servers]
+>   [servers.alpha]
+>   ip = "10.0.0.1"
+>   dc = "eqdc10"
+> 
+>   [servers.beta]
+>   ip = "10.0.0.2"
+>   dc = "eqdc10"
+> ````
 
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `JsonNode`, combined with the `JacksonTOMLToJsonNodeMapper`:
 
@@ -462,27 +462,27 @@ JsonNode json = config.getBean();
 System.out.println(json.toPrettyString());
 ````
 
-> The JSON generated by this configuration will be as follows:
-
-````json
-{
-  "database" : {
-    "server" : "192.168.1.1",
-    "ports" : [ 8001, 8001, 8002 ],
-    "connection_max" : 5000
-  },
-  "servers" : {
-    "alpha" : {
-      "ip" : "10.0.0.1",
-      "dc" : "eqdc10"
-    },
-    "beta" : {
-      "ip" : "10.0.0.2",
-      "dc" : "eqdc10"
-    }
-  }
-}
-````
+> 💡 The JSON generated by this configuration will be as follows:
+>
+> ````json
+> {
+>   "database" : {
+>     "server" : "192.168.1.1",
+>     "ports" : [ 8001, 8001, 8002 ],
+>     "connection_max" : 5000
+>   },
+>   "servers" : {
+>     "alpha" : {
+>       "ip" : "10.0.0.1",
+>       "dc" : "eqdc10"
+>     },
+>     "beta" : {
+>       "ip" : "10.0.0.2",
+>       "dc" : "eqdc10"
+>     }
+>   }
+> }
+> ````
 
 3. Use the *getters* available in the `Configuration` class to access document data using JSONPath expressions:
 
