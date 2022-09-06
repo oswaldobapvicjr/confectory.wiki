@@ -1,3 +1,22 @@
+## 2.3.0 <sup>(2022-09)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.3.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.3.0)
+
+#### New features/enhancements
+
+- `[#89]` **[confectory-core]** Add new JsonMergeOption class
+- `[#90]` **[confectory-core]** Support multiple distinct keys for JSON merger
+- `[#91]` **[confectory-core]** Improve logging of JSON merger
+- `[#92]` **[confectory-core]** Migrate JSON merger to project `net.obvj:jsonmerge`
+- `[#96]` **[confectory-core]** Ugrade `net.obvj:jsonmerge` from 1.0.0 to 1.1.0
+
+#### Security fixes
+
+- `[#84]` **[confectory-core]** Avoid StringSource data output via `toString()`
+- `[#93]` **[confectory-datamapper-gson]** Upgrade `com.google.code.gson:gson` from 2.9.0 to 2.9.1
+- `[#94]` **[confectory-datamapper-snakeyaml]** Upgrade `org.yaml:snakeyaml` from 1.30 to 1.31
+- `[#95]` **[confectory-datamapper-jackson2-\*]** Upgrade to Jackson 2.13.4
+
+***
+
 ## 2.2.0 <sup>(2022-07)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.2.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.2.0)
 
 #### New features/enhancements
