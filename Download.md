@@ -2,20 +2,20 @@
 
 Because Confectory is a **modular** project, we offer separate dependencies that can be selected according to your needs, reducing the amount of unintended transitive dependencies in your application.
 
-## Latest release: 2.2.0 <sup>(2022-07)</sup>
+## Latest release: 2.3.0 <sup>(2022-09)</sup>
 
 Click on the Maven Central Repository link associated with each module for instructions on how to configure that module in your project or direct links to the actual JAR file in the repository.
 
 | Module                                  | Maven Central Repository link                                                                     |
 |-----------------------------------------|---------------------------------------------------------------------------------------------------|
-| **confectory-core**                     | [2.2.0](https://search.maven.org/artifact/net.obvj/confectory-core/2.2.0/jar)                     |
-| **confectory-datamapper-json-org**      | [2.2.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-json-org/2.2.0/jar)      |
-| **confectory-datamapper-gson**          | [2.2.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-gson/2.2.0/jar)          |
-| **confectory-datamapper-jackson2-json** | [2.2.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-json/2.2.0/jar) |
-| **confectory-datamapper-jackson2-toml** | [2.2.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-toml/2.2.0/jar) |
-| **confectory-datamapper-jackson2-xml**  | [2.2.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-xml/2.2.0/jar)  |
-| **confectory-datamapper-jackson2-yaml** | [2.2.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-yaml/2.2.0/jar) |
-| **confectory-datamapper-snakeyaml**     | [2.2.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-snakeyaml/2.2.0/jar)     |
+| **confectory-core**                     | [2.3.0](https://search.maven.org/artifact/net.obvj/confectory-core/2.3.0/jar)                     |
+| **confectory-datamapper-json-org**      | [2.3.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-json-org/2.3.0/jar)      |
+| **confectory-datamapper-gson**          | [2.3.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-gson/2.3.0/jar)          |
+| **confectory-datamapper-jackson2-json** | [2.3.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-json/2.3.0/jar) |
+| **confectory-datamapper-jackson2-toml** | [2.3.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-toml/2.3.0/jar) |
+| **confectory-datamapper-jackson2-xml**  | [2.3.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-xml/2.3.0/jar)  |
+| **confectory-datamapper-jackson2-yaml** | [2.3.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-yaml/2.3.0/jar) |
+| **confectory-datamapper-snakeyaml**     | [2.3.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-snakeyaml/2.3.0/jar)     |
 
 ***
 
