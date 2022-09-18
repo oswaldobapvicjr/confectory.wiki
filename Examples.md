@@ -560,7 +560,8 @@ Configuration<JSONObject> config2 = Configuration.<JSONObject>builder()
 
 ````java
 Configuration<JSONObject> merged = config1.merge(config2,
-                JsonMergeOption.distinctKey("$.agents", "class"));
+                JsonMergeOption.onPath("$.agents").findObjectsIdentifiedBy("class")
+                       .thenPickTheHighestPrecedenceOne());
 ````
 
 > ℹ️ The `merge` method accepts an arbitrary number of merge options.
