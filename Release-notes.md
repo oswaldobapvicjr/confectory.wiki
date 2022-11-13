@@ -1,19 +1,32 @@
+## 2.3.1 <sup>(2022-11)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.3.1)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.3.1)
+
+#### Security fixes
+
+- `[#098]` **[datamapper-snakeyaml]** Upgrade `snakeyaml` from 1.31 to 1.32
+- `[#100]` **[core]** Upgrade `commons-text` from 1.9 1.10.0
+- `[#101]` **[datamapper-jackson2-\*]** Upgrade to Jackson 2.13.4.2
+- `[#102]` **[datamapper-snakeyaml]** Upgrade `snakeyaml` from 1.32 to 1.33
+- `[#103]` **[datamapper-jackson2-\*]** Upgrade to Jackson 2.14.0
+- `[#104]` **[core]** Upgrade `jsonmerge` from 1.1.0 to 1.2.0
+
+***
+
 ## 2.3.0 <sup>(2022-09)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.3.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.3.0)
 
 #### New features/enhancements
 
-- `[#89]` **[confectory-core]** Add new JsonMergeOption class
-- `[#90]` **[confectory-core]** Support multiple distinct keys for JSON merger
-- `[#91]` **[confectory-core]** Improve logging of JSON merger
-- `[#92]` **[confectory-core]** Migrate JSON merger to project `net.obvj:jsonmerge`
-- `[#96]` **[confectory-core]** Ugrade `net.obvj:jsonmerge` from 1.0.0 to 1.1.0
+- `[#089]` **[core]** Add new JsonMergeOption class
+- `[#090]` **[core]** Support multiple distinct keys for JSON merger
+- `[#091]` **[core]** Improve logging of JSON merger
+- `[#092]` **[core]** Migrate JSON merger to project `net.obvj:jsonmerge`
+- `[#096]` **[core]** Ugrade `net.obvj:jsonmerge` from 1.0.0 to 1.1.0
 
 #### Security fixes
 
-- `[#84]` **[confectory-core]** Avoid StringSource data output via `toString()`
-- `[#93]` **[confectory-datamapper-gson]** Upgrade `com.google.code.gson:gson` from 2.9.0 to 2.9.1
-- `[#94]` **[confectory-datamapper-snakeyaml]** Upgrade `org.yaml:snakeyaml` from 1.30 to 1.31
-- `[#95]` **[confectory-datamapper-jackson2-\*]** Upgrade to Jackson 2.13.4
+- `[#084]` **[core]** Avoid StringSource data output via `toString()`
+- `[#093]` **[datamapper-gson]** Upgrade `com.google.code.gson:gson` from 2.9.0 to 2.9.1
+- `[#094]` **[datamapper-snakeyaml]** Upgrade `org.yaml:snakeyaml` from 1.30 to 1.31
+- `[#095]` **[datamapper-jackson2-\*]** Upgrade to Jackson 2.13.4
 
 ***
 
@@ -21,16 +34,16 @@
 
 #### New features/enhancements
 
-- `[#80]` **[confectory-core]** Make JSON ConfigurationMerger generic for additional providers
-- `[#81]` **[confectory-datamapper-gson]** New JSON ConfigurationMerger bridge for the Gson provider
-- `[#82]` **[confectory-datamapper-json-org]** New JSON ConfigurationMerger bridge for the json.org provider
-- `[#83]` **[confectory-datamapper-jackson2-\*]** New JSON ConfigurationMerger bridge for the Jackson provider
-- `[#86]` **[confectory-core]** New method `Configuration.merge(other)`
+- `[#080]` **[core]** Make JSON ConfigurationMerger generic for additional providers
+- `[#081]` **[datamapper-gson]** New JSON ConfigurationMerger bridge for the Gson provider
+- `[#082]` **[datamapper-json-org]** New JSON ConfigurationMerger bridge for the json.org provider
+- `[#083]` **[datamapper-jackson2-\*]** New JSON ConfigurationMerger bridge for the Jackson provider
+- `[#086]` **[core]** New method `Configuration.merge(other)`
 
 #### Security fixes
 
-- `[#79]` **[confectory-datamapper-jackson2-\*]** Upgrade to Jackson 2.13.3
-- `[#88]` **[confectory-core]** Upgrade to Performetrics 2.3.0
+- `[#079]` **[datamapper-jackson2-\*]** Upgrade to Jackson 2.13.3
+- `[#088]` **[core]** Upgrade to Performetrics 2.3.0
 
 ***
 
@@ -38,13 +51,13 @@
 
 #### New features/enhancements
 
-- `[#19]` **[confectory-core]** New PropertiesConfigurationMerger
-- `[#20]` **[confectory-core]** New JSONObjectConfigurationMerger
+- `[#019]` **[core]** New PropertiesConfigurationMerger
+- `[#020]` **[core]** New JSONObjectConfigurationMerger
 
 #### Security fixes
 
-- `[#76]` **[confectory-core]** Upgrade `org.slf4j:slf4j-api` from 1.7.35 to 1.7.36
-- `[#78]` **[confectory-datamapper-jackson2-\*]** Upgrade to Jackson 2.13.2.2
+- `[#076]` **[core]** Upgrade `org.slf4j:slf4j-api` from 1.7.35 to 1.7.36
+- `[#078]` **[datamapper-jackson2-\*]** Upgrade to Jackson 2.13.2.2
 
 ***
 
@@ -52,13 +65,13 @@
 
 #### New features/enhancements
 
-- `[#68]` **[confectory-core]** New INI-to-JSONObject Mapper
-- `[#69]` **[confectory-core]** New INI-to-object Mapper
-- `[#70]` **[confectory-datamapper-gson]** Upgrade `com.google.code.gson:gson` from 2.8.9 to 2.9.0
-- `[#71]` **[confectory-core]** Secure thread-safety for the INI mappers
-- `[#72]` **[confectory-core]** Upgrade `org.slf4j:slf4j-api` dependency from 1.7.33 to 1.7.35
-- `[#73]` **[confectory-core]** Upgrade `com.jayway.jsonpath:json-path` from 2.6.0 to 2.7.0
-- `[#74]` **[confectory-core]** New json-smart JSONObject mapper
+- `[#068]` **[core]** New INI-to-JSONObject Mapper
+- `[#069]` **[core]** New INI-to-object Mapper
+- `[#070]` **[datamapper-gson]** Upgrade `com.google.code.gson:gson` from 2.8.9 to 2.9.0
+- `[#071]` **[core]** Secure thread-safety for the INI mappers
+- `[#072]` **[core]** Upgrade `org.slf4j:slf4j-api` dependency from 1.7.33 to 1.7.35
+- `[#073]` **[core]** Upgrade `com.jayway.jsonpath:json-path` from 2.6.0 to 2.7.0
+- `[#074]` **[core]** New json-smart JSONObject mapper
 
 ***
 
@@ -66,9 +79,9 @@
 
 #### New features/enhancements
 
-- `[#65]` **[confectory-core]** New PropertiesToObjectMapper
-- `[#66]` **[confectory-core]** Add new method to get raw JSONPath results
-- `[#67]` Module relocation from **datamapper-lite** to **datamapper-json-org**
+- `[#065]` **[core]** New PropertiesToObjectMapper
+- `[#066]` **[core]** Add new method to get raw JSONPath results
+- `[#067]` Module relocation from **datamapper-lite** to **datamapper-json-org**
 
 ***
 
@@ -76,8 +89,8 @@
 
 #### New features/enhancements
 
-- `[#62]` New module **confectory-datamapper-snakeyaml** created
-- `[#64]` New module **confectory-datamapper-jackson2-toml** created
+- `[#062]` New module **confectory-datamapper-snakeyaml** created
+- `[#064]` New module **confectory-datamapper-jackson2-toml** created
 
 ***
 
@@ -85,7 +98,7 @@
 
 #### Security fixes
 
-- `[#59]` **[confectory-datamapper-jackson2\*]** Upgrade to Jackson 2.13.1 to fix a DoS vulnerability issue
+- `[#059]` **[datamapper-jackson2\*]** Upgrade to Jackson 2.13.1 to fix a DoS vulnerability issue
 
 ***
 
@@ -93,13 +106,13 @@
 
 #### New features/enhancements
 
-- `[#51]` **[confectory-core]** ConfigurationContainer API improvements
-- `[#54]` **[confectory-core]** Type-safe Configuration Container introduced
-- `[#57]` **[confectory-core]** Adding omitted exception details from optional configuration loading
+- `[#051]` **[core]** ConfigurationContainer API improvements
+- `[#054]` **[core]** Type-safe Configuration Container introduced
+- `[#057]` **[core]** Adding omitted exception details from optional configuration loading
 
 #### Bug fixes
 
-- `[#52]` **[confectory-core]** Lower-precedence values returned by the ConfigurationContainer
+- `[#052]` **[core]** Lower-precedence values returned by the ConfigurationContainer
 
 ***
 
@@ -107,10 +120,10 @@
 
 #### New features/enhancements
 
-- `[#17]` Introducing the **confectory-datamapper-gson** module
-- `[#18]` **[confectory-core]** New URL Source
-- `[#47]` **[confectory-core]** Strict Configuration data retrieval
-- `[#48]` **[confectory-core]** Lazy Configuration loading
+- `[#017]` Introducing the **confectory-datamapper-gson** module
+- `[#018]` **[core]** New URL Source
+- `[#047]` **[core]** Strict Configuration data retrieval
+- `[#048]` **[core]** Lazy Configuration loading
 
 ***
 
@@ -118,7 +131,7 @@
 
 #### Bug fixes
 
-- `[#43]` **[confectory-datamapper-jackson2\*]** JSONPath not supported by Jackson's XML-to-JsonNode mapper
+- `[#043]` **[datamapper-jackson2\*]** JSONPath not supported by Jackson's XML-to-JsonNode mapper
 
 ***
 
@@ -126,11 +139,11 @@
 
 #### New features/enhancements
 
-- `[#14]` Introducing the **confectory-datamapper-jackson2-json** module
-- `[#15]` Introducing the **confectory-datamapper-jackson2-xml** module
-- `[#16]` Introducing the **confectory-datamapper-jackson2-yaml** module
-- `[#38]` **[confectory-datamapper-jackson2\*]** Jackson mappers to produce user-defined beans
-- `[#40]` **[confectory-core]** DynamicSource must differentiate a mapping error from a file-not-found issue
+- `[#014]` Introducing the **confectory-datamapper-jackson2-json** module
+- `[#015]` Introducing the **confectory-datamapper-jackson2-xml** module
+- `[#016]` Introducing the **confectory-datamapper-jackson2-yaml** module
+- `[#038]` **[datamapper-jackson2\*]** Jackson mappers to produce user-defined beans
+- `[#040]` **[core]** DynamicSource must differentiate a mapping error from a file-not-found issue
 
 ***
 
@@ -138,9 +151,9 @@
 
 #### New features/enhancements
 
-- `[#12]` Introducing the **confectory-datamapper-lite** module
-- `[#13]` **[confectory-datamapper-lite]** Retrieving JSON configuration data using JSONPath
-- `[#31]` **[confectory-core]** DataFetchStrategy enhancement
+- `[#012]` Introducing the **confectory-datamapper-lite** module
+- `[#013]` **[datamapper-lite]** Retrieving JSON configuration data using JSONPath
+- `[#031]` **[core]** DataFetchStrategy enhancement
 
 ***
 
@@ -148,11 +161,11 @@
 
 #### New features/enhancements
 
-- `[#02]` **[confectory-core]** Introducing the ConfigurationBuilder with support to Properties files
-- `[#04]` **[confectory-core]** Supporting optional configuration/properties
-- `[#05]` **[confectory-core]** CI implementation setup with GitHub Actions
-- `[#06]` **[confectory-core]** Introducing the ConfigurationContainer
-- `[#07]` **[confectory-core]** Introducing the Confectory façade and the default/static container
-- `[#08]` **[confectory-core]** Measuring loading times for file sources
-- `[#24]` **[confectory-core]** New ConfigurationContainer data-fetch strategies
-- `[#25]` **[confectory-core]** Introducing the new DynamicSource
+- `[#002]` **[core]** Introducing the ConfigurationBuilder with support to Properties files
+- `[#004]` **[core]** Supporting optional configuration/properties
+- `[#005]` **[core]** CI implementation setup with GitHub Actions
+- `[#006]` **[core]** Introducing the ConfigurationContainer
+- `[#007]` **[core]** Introducing the Confectory façade and the default/static container
+- `[#008]` **[core]** Measuring loading times for file sources
+- `[#024]` **[core]** New ConfigurationContainer data-fetch strategies
+- `[#025]` **[core]** Introducing the new DynamicSource
