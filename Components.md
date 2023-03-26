@@ -116,15 +116,10 @@ There are several mappers available for different purposes, as enumerated in the
 </thead>
 <tbody>
   <tr>
-    <td rowspan="6"><b>confectory-core</b></td>
-    <td><b>PropertiesMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
-    <td>java.util.Properties</td>
-  </tr>
-  <tr>
-    <td><b>PropertiesToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
-    <td>T (user-defined)</td>
+    <td rowspan="7"><b>confectory-core</b></td>
+    <td><b>DocumentMapper</b><sup>1</sup></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
+    <td>org.w3c.dom.Document</td>
   </tr>
   <tr>
     <td><b>INIToJSONObjectMapper</b></td>
@@ -140,6 +135,16 @@ There are several mappers available for different purposes, as enumerated in the
     <td><b>JSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
     <td>net.minidev.json.JSONObject</td>
+  </tr>
+  <tr>
+    <td><b>PropertiesMapper</b></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
+    <td>java.util.Properties</td>
+  </tr>
+  <tr>
+    <td><b>PropertiesToObjectMapper&lt;T&gt;</b></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
+    <td>T (user-defined)</td>
   </tr>
   <tr>
     <td><b>StringMapper</b></td>
@@ -228,3 +233,6 @@ There are several mappers available for different purposes, as enumerated in the
   </tr>
 </tbody>
 </table>
+______________________________
+
+<sup>1</sup> Since 2.4.0
