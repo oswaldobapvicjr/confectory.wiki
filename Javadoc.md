@@ -1,6 +1,24 @@
 This page contains links to the Javadoc API Documentation for each module and version.
 
-## Latest release: 2.3.1 <sup>(2022-11)</sup>
+## Latest release: 2.4.0 <sup>(2023-05)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [2.4.0](https://javadoc.io/doc/net.obvj/confectory-core/2.4.0)                     |
+| **confectory-datamapper-json-org**      | [2.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-json-org/2.4.0)      |
+| **confectory-datamapper-gson**          | [2.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-gson/2.4.0)          |
+| **confectory-datamapper-jackson2-json** | [2.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/2.4.0) |
+| **confectory-datamapper-jackson2-toml** | [2.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-toml/2.4.0) |
+| **confectory-datamapper-jackson2-xml**  | [2.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/2.4.0)  |
+| **confectory-datamapper-jackson2-yaml** | [2.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/2.4.0) |
+| **confectory-datamapper-snakeyaml**     | [2.4.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/2.4.0)     |
+
+***
+
+<details>
+<summary>Older releases</summary>
+
+## 2.3.1 <sup>(2022-11)</sup>
 
 | Module                                  | Javadoc                                                                            |
 |-----------------------------------------|------------------------------------------------------------------------------------|
@@ -14,9 +32,6 @@ This page contains links to the Javadoc API Documentation for each module and ve
 | **confectory-datamapper-snakeyaml**     | [2.3.1](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/2.3.1)     |
 
 ***
-
-<details>
-<summary>Older releases</summary>
 
 ## 2.3.0 <sup>(2022-09)</sup>
 
