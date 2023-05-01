@@ -1,3 +1,28 @@
+## 2.4.0 <sup>(2023-05)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.4.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.4.0)
+
+#### New features/enhancements
+
+- `[#108]` **[core]** Set `DataFetchStrategy.LENIENT` as default
+- `[#112]` **[core]** New `DocumentMapper` for XML and data retrieval using XPath
+- `[#122]` **[datamapper-jackson2-\*]** Support for Jackson modules discovery
+
+#### Security enhancements
+
+- `[#109]` **[datamapper-gson]** Upgrade Gson from 2.9.1 to 2.10.1
+- `[#111]` **[datamapper-snakeyaml]** Upgrade SnakeYAML to 2.0
+- `[#113]` **[core]** Upgrade JSON Smart to 2.4.10
+- `[#115]` **[core]** Upgrade SLF4J to 2.0.7
+- `[#116]` **[datamapper-json-org]** Upgrade JSON-Java to 20230227
+- `[#117]` **[core]** Upgrade JSON-Path to 2.8.0
+- `[#118]` **[datamapper-jackson2-\*]** Upgrade Jackson to 2.15.0
+
+#### Other improvements
+
+- `[#114]` **[core]** Upgrade Performetrics to 2.4.0
+- `[#121]` **[core]** Upgrade JSONMerge to 1.2.1
+
+***
+
 ## 2.3.1 <sup>(2022-11)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.3.1)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.3.1)
 
 #### Security fixes
