@@ -2,7 +2,8 @@
 - [[Load properties file as POJO|Examples#load-properties-file-as-pojo]]
 - [[Load JSON document from the file system as JSONObject|Examples#Load-json-document-from-the-file-system-as-jsonobject]]
 - [[Load JSON document as POJO using Gson|Examples#Load-json-document-as-pojo-using-gson]]
-- [[Load XML document as JSONObject|Examples#Load-xml-document-as-jsonobject]]
+- [[Load XML file from classpath|Examples#Load-xml-file-from-classpath]]
+- [[Load XML from URL as JSONObject|Examples#Load-xml-from-url-as-jsonobject]]
 - [[Load YAML document as JSONObject using SnakeYAML|Examples#Load-yaml-document-as-jsonobject-using-snakeyaml]]
 - [[Load TOML document as JsonNode|Examples#Load-toml-document-as-jsonnode]]
 - [[Merge two YAML files|Examples#Merge-two-yaml-files]]
@@ -15,7 +16,7 @@
 
 
 
-## Load properties file from classpath
+# Load properties file from classpath
 
 This example demonstrates how to load a properties file from the classpath.
 
@@ -64,9 +65,9 @@ System.out.println(config.getInteger("web.port"));   // result: 1910
 
 
 
-## Load properties file as POJO
+# Load properties file as POJO
 
-This example demonstrates how to load a properties file into a POJO (user-defined object).
+This example demonstrates loading a properties file into a POJO (user-defined object).
 
 | :information_source: Required module  |  confectory-core |
 |---------------------------------------|------------------|
@@ -116,7 +117,7 @@ MyProperties myProperties = config.getBean();
 
 
 
-## Load JSON document from the file system as JSONObject
+# Load JSON document from the file system as JSONObject
 
 This example demonstrates how to load a JSON document from a local file in the file system as a `JSONObject` (json-smart implementation).
 
@@ -179,9 +180,9 @@ JSONObject json = config.getBean();
 
 
 
-## Load JSON document as POJO using Gson
+# Load JSON document as POJO using Gson
 
-This example demonstrates how to load a JSON document into a POJO (user-defined object) using Gson as the mapping provider.
+This example demonstrates loading a JSON document into a POJO (user-defined object) using Gson as the mapping provider.
 
 | :information_source: Required module  |  confectory-datamapper-gson |
 |---------------------------------------|-----------------------------|
@@ -245,12 +246,73 @@ MyBean myBean = config.getBean();
 
 
 
+
 ***
 
 
 
 
-## Load XML document as JSONObject
+# Load XML file from classpath
+
+This example demonstrates how to load an XML document from the classpath and use XPath to query its elements and attributes.
+
+| :information_source: Required module  |  confectory-core |
+|---------------------------------------|------------------|
+
+> Suppose you have the following XML file available in your classpath (agents.xml):
+>
+> ````xml
+> <conf>
+>     <enabled>true</enabled>
+>     <agents>
+>         <agent>
+>             <class>Agent1</class>
+>             <interval>*/2 * * * *</interval>
+>         </agent>
+>         <agent>
+>             <class>Agent2</class>
+>             <interval>10s</interval>
+>         </agent>
+>     </agents>
+> </conf>
+> ````
+
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `org.w3c.dom.Document` with a `DocumentMapper`:
+
+````java
+import org.w3c.dom.Document;
+import net.obvj.confectory.*;
+...
+Configuration<Document> config = new ConfigurationBuilder<Document>()
+        .source("classpath://agents.xml")
+        .mapper(new DocumentMapper())
+        .build();
+````
+
+2. Use the *getters* available in the `Configuration` class to access document data using **XPath** expressions:
+
+````java
+System.out.println(config.getString("/conf/enabled")); // result: true
+System.out.println(config.getString("//agents/agent[1]/class")); // result: "Agent1"
+System.out.println(config.getString("//agents/agent[class='Agent2']/interval")); // result: "10s"
+
+````
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
+
+
+
+***
+
+
+
+
+# Load XML from URL as JSONObject
 
 This example demonstrates how to load an XML document from a URL into a `JSONObject` (json.org reference implementation).
 
@@ -330,13 +392,12 @@ System.out.println(config.getString("**.agent[?(@.class=='Agent1')].interval"));
 
 
 
-
 ***
 
 
 
 
-## Load YAML document as JSONObject using SnakeYAML
+# Load YAML document as JSONObject using SnakeYAML
 
 This example demonstrates how to load a YAML document into a `JSONObject`.
 
@@ -368,7 +429,7 @@ Configuration<JSONObject> config = new ConfigurationBuilder<JSONObject>()
         .build();
 ````
 
-> ✅ Since json-smart's JSONObject extends `java.util.HashMap`, there is no overhead in the conversion from SnakeYAML map to this JSON implementation.
+> ✅ Since json-smart's JSONObject extends `java.util.HashMap`, there is no overhead in converting from SnakeYAML map to this JSON implementation.
 
 2. If you want to check the parse result, you can print the generated JSONObject:
 
@@ -418,9 +479,9 @@ System.out.println(config.getLong("$.contactDetails[?(@.type=='mobile')].number"
 
 
 
-## Load TOML document as JsonNode
+# Load TOML document as JsonNode
 
-This example demonstrates how to load a TOML document into Jackson's `JsonNode` for query using JSONPath:
+This example demonstrates how to load a TOML document into Jackson's `JsonNode` for queries using JSONPath:
 
 | :information_source: Required module  |  confectory-datamapper-jackson2-toml |
 |---------------------------------------|--------------------------------------|
@@ -505,7 +566,7 @@ System.out.println(config.getInteger("$.database.ports[0]")); // result: 8001
 
 
 
-## Merge two YAML files
+# Merge two YAML files
 
 This example demonstrates how to merge two YAML configuration sources.
 
@@ -564,7 +625,7 @@ Configuration<JSONObject> merged = config1.merge(config2,
                        .thenPickTheHighestPrecedenceOne());
 ````
 
-> ℹ️ The `merge` method accepts an arbitrary number of merge options.
+> ℹ️ The `merge` method accepts an arbitrary number of options.
 
 > 💡 The JSON generated by the merge operation will be as follows:
 >
