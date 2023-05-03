@@ -7,7 +7,7 @@
 - Easy configuration setup, always combining a **Source** (e.g.: file or URL) and a **Mapper**
 - Data query using **JSONPath**, **XPath** or user-defined beans
 - Support for the **best JSON providers** available in the community (e.g.: Jackson, GSON)
-- **Multiple configuration formats** (e.g.: Properties, INI, XML, JSON, YAML, or TOML) with custom precedence levels for each source
+- **Multiple configuration formats** (e.g.: Properties, INI, XML, JSON, YAML, or TOML) with custom precedence levels
 - **Lazy loading** of configuration sources
 - Configuration data organization using **namespaces**
 - **Merge** of configuration data from different sources
