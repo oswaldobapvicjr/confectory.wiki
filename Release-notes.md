@@ -1,3 +1,35 @@
+## 2.5.0 <sup>(2024-03)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.5.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.5.0)
+
+#### New features/enhancements
+
+- `[#124]` **[core]** Support date parsing out-of-the-box inside core object mappers
+- `[#125]` **[core]** Support enum types inside core object mappers
+- `[#129]` **[core]** Support additional standard types
+- `[#130]` **[core]** New `TypeConverter` interface and `@Property` attribute for custom conversion
+- `[#132]` **[core]** Support custom `TypeConverter` setup from INI to object
+- `[#133]` **[core]** Allow object instantiation without calling the default constructor
+- `[#138]` **[core]** New methods to encode results as string
+- `[#160]` **[core]** Update minimum JDK version to 11 & add support to JDK 21 LTS
+
+#### Security enhancements
+
+- `[#141]` **[core]** Upgrade JSON Smart to 2.5.0
+- `[#144]` **[datamapper-snakeyaml]** Upgrade SnakeYAML to 2.2
+- `[#150]` **[core]** Upgrade `commons-text` to 1.11.0
+- `[#152]` **[core]** Upgrade `commons-lang3` to 3.14.0
+- `[#153]` **[core]** Upgrade `commons-io` to 2.15.1
+- `[#154]` **[datamapper-jackson2-\*]** Upgrade Jackson to 2.16.1
+- `[#156]` **[core]** Upgrade JSON-Path to 2.9.0
+- `[#159]` **[core]** Upgrade SLF4J to 2.0.12
+- `[#162]` **[datamapper-json-org]** Upgrade JSON-Java to 20240205
+
+#### Other improvements
+
+- `[#135]` **[core]** Javadoc improvements in general
+- `[#161]` **[core]** Upgrade JSONMerge to 1.2.2
+
+***
+
 ## 2.4.0 <sup>(2023-05)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.4.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.4.0)
 
 #### New features/enhancements
