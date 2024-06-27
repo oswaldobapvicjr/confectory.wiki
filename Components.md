@@ -132,13 +132,13 @@ There are several mappers available for different purposes, as enumerated in the
   <tr>
     <td><b>DocumentMapper</b><sup>2</sup></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
-    <td>org.w3c.dom.Document</td>
+    <td><sub><sup>org.w3c.dom.</sub></sup>Document</td>
     <td>XPath</td>
   </tr>
   <tr>
     <td><b>INIToJSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen" alt="ini"></td>
-    <td>net.minidev.json.JSONObject</td>
+    <td><sub><sup>net.minidev.json.</sub></sup>JSONObject</td>
     <td>JsonPath</td>
   </tr>
   <tr>
@@ -150,13 +150,13 @@ There are several mappers available for different purposes, as enumerated in the
   <tr>
     <td><b>JSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
-    <td>net.minidev.json.JSONObject</td>
+    <td><sub><sup>net.minidev.json.</sub></sup>JSONObject</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>PropertiesMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
-    <td>java.util.Properties</td>
+    <td><sub><sup>java.util.</sub></sup>Properties</td>
     <td>key/value</td>
   </tr>
   <tr>
@@ -168,14 +168,14 @@ There are several mappers available for different purposes, as enumerated in the
   <tr>
     <td><b>StringMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=TXT&color=lightgray" alt="txt"></td>
-    <td>java.util.String</td>
+    <td><sub><sup>java.util.</sub></sup>String</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="3"><b>confectory-datamapper-json-org</b></td>
     <td><b>JsonOrgJSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
-    <td rowspan="3">org.json.JSONObject</td>
+    <td rowspan="3"><sub><sup>org.json.</sub></sup>JSONObject</td>
     <td rowspan="3">JsonPath</td>
   </tr>
   <tr>
@@ -190,7 +190,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td rowspan="2"><b>confectory-datamapper-gson</b></td>
     <td><b>GsonJsonObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
-    <td>com.google.gson.JsonObject</td>
+    <td><sub><sup>com.google.gson.</sub></sup>JsonObject</td>
     <td>JsonPath</td>
   </tr>
   <tr>
@@ -203,7 +203,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td rowspan="2"><b>confectory-datamapper-jackson2-json</b></td>
     <td><b>JacksonJsonNodeMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
-    <td>com.fasterxml.jackson.databind.JsonNode</td>
+    <td><sub><sup>com.fasterxml.jackson.databind.</sub></sup>JsonNode</td>
     <td>JsonPath</td>
   </tr>
   <tr>
@@ -216,7 +216,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td rowspan="2"><b>confectory-datamapper-jackson2-toml</b></td>
     <td><b>JacksonTOMLToJsonNodeMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=TOML&color=teal" alt="toml"></td>
-    <td>com.fasterxml.jackson.databind.JsonNode</td>
+    <td><sub><sup>com.fasterxml.jackson.databind.</sub></sup>JsonNode</td>
     <td>JsonPath</td>
   </tr>
   <tr>
@@ -229,7 +229,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td rowspan="2"><b>confectory-datamapper-jackson2-xml</b></td>
     <td><b>JacksonXMLToJsonNodeMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
-    <td>com.fasterxml.jackson.databind.JsonNode</td>
+    <td><sub><sup>com.fasterxml.jackson.databind.</sub></sup>JsonNode</td>
     <td>JsonPath</td>
   </tr>
   <tr>
@@ -242,7 +242,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td rowspan="2"><b>confectory-datamapper-jackson2-yaml</b></td>
     <td><b>JacksonYAMLToJsonNodeMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
-    <td>com.fasterxml.jackson.databind.JsonNode</td>
+    <td><sub><sup>com.fasterxml.jackson.databind.</sub></sup>JsonNode</td>
     <td>JsonPath</td>
   </tr>
   <tr>
@@ -255,7 +255,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td rowspan="2"><b>confectory-datamapper-snakeyaml</b></td>
     <td><b>YAMLToJSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
-    <td>net.minidev.json.JSONObject</td>
+    <td><sub><sup>net.minidev.json.</sub></sup>JSONObject</td>
     <td>JsonPath</td>
   </tr>
   <tr>
