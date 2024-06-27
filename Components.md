@@ -16,14 +16,14 @@ A Configuration is an object that consists of the combination of a data **Source
   <tr>
     <td><b>source</b></td>
     <td>[[Source|Components#Source]]</td>
-    <td>The source associated with this configuration (see [[Source|Components#Source]])</td>
+    <td>The source associated with this configuration</td>
     <td>Yes</td>
     <td>N/A</td>
    </tr>
   <tr>
     <td><b>mapper</b></td>
     <td>[[Mapper|Components#Mapper]]</td>
-    <td>The mapper associated with this configuration (see [[Mapper|Components#Mapper]])</td>
+    <td>The mapper associated with this configuration</td>
     <td>Yes</td>
     <td>DynamicMapper<sup>1</sup></td>
    </tr>
@@ -123,6 +123,7 @@ There are several mappers available for different purposes, as enumerated in the
         <img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen" alt="ini"><br>
         <img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"><br>
         <img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=TXT&color=lightgray" alt="txt"><br>
         <img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="XML">
     </td>
     <td><i>Dynamic</i></td>
@@ -166,7 +167,7 @@ There are several mappers available for different purposes, as enumerated in the
   </tr>
   <tr>
     <td><b>StringMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Any&color=lightgray" alt="any"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=TXT&color=lightgray" alt="txt"></td>
     <td>java.util.String</td>
     <td>N/A</td>
   </tr>
@@ -268,6 +269,5 @@ There are several mappers available for different purposes, as enumerated in the
 
 ______________________________
 
-<sup>1</sup> Since 2.6.0
-
+<sup>1</sup> Since 2.6.0<br>
 <sup>2</sup> Since 2.4.0
