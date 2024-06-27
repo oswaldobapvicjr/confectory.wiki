@@ -1,6 +1,6 @@
 ## Configuration
 
-A Configuration is an object that basically consists of the combination of a data **Source** and a **Mapper** with the purpose of loading data from different media (e.g.: file, URL) and formats (e.g.: JSON, XML, YAML), and a set of auxiliary attributes that may modify its behavior or qualify its output.
+A Configuration is an object that consists of the combination of a data **Source** and a **Mapper** to load data from different media (e.g.: file, URL) and formats (e.g.: JSON, XML, YAML), and a set of auxiliary attributes that may modify its behavior or qualify its output.
 
 <table>
 <thead>
@@ -25,7 +25,7 @@ A Configuration is an object that basically consists of the combination of a dat
     <td>[[Mapper|Components#Mapper]]</td>
     <td>The mapper associated with this configuration (see [[Mapper|Components#Mapper]])</td>
     <td>Yes</td>
-    <td>N/A</td>
+    <td>DynamicMapper<sup>1</sup></td>
    </tr>
   <tr>
     <td><b>namespace</b></td>
@@ -51,7 +51,7 @@ A Configuration is an object that basically consists of the combination of a dat
    <tr>
     <td><b>lazy</b></td>
     <td>boolean</td>
-    <td>A flag determining that the source shall not be loaded until the data is actually needed</td>
+    <td>A flag determining that the source shall not be loaded until the data is needed</td>
     <td>No</td>
     <td>false</td>
    </tr>
@@ -88,7 +88,7 @@ There are different implementations available for dedicated purposes, as enumera
   </tr>
   <tr>
     <td><b>StringSource</b></td>
-    <td>Load contens of a string</td>
+    <td>Load contents of a string</td>
   </tr>
   <tr>
     <td><b>URLSource</b></td>
@@ -101,7 +101,7 @@ There are different implementations available for dedicated purposes, as enumera
 
 ## Mapper
 
-A Mapper is an object that carries the business logic for parsing the input stream open by the Source and producing the final object, which can be typically an "object container" (such as HashMap or JSON object, for example), or even POJOs (user-defined beans), depending on the selected object.
+A Mapper is an object that carries the business logic for parsing the input stream open by the Source and producing the final object, which can typically be an "object container" (such as HashMap or JSON object, for example), or even POJOs (user-defined beans), depending on the selected object.
 
 There are several mappers available for different purposes, as enumerated in the following table:
 
@@ -112,50 +112,70 @@ There are several mappers available for different purposes, as enumerated in the
     <th>Mapper</th>
     <th>Input format</th>
     <th>Output type</th>
+    <th>Query language</th>
   </tr>
 </thead>
-<tbody>
+<body>
   <tr>
-    <td rowspan="7"><b>confectory-core</b></td>
-    <td><b>DocumentMapper</b><sup>1</sup></td>
+    <td rowspan="8"><b>confectory-core</b></td>
+    <td><b>DynamicMapper</b><sup>1</sup></td>
+    <td>
+        <img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen" alt="ini"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="XML">
+    </td>
+    <td><i>Dynamic</i></td>
+    <td><i>Dynamic</i></td>
+  </tr>
+  <tr>
+    <td><b>DocumentMapper</b><sup>2</sup></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
     <td>org.w3c.dom.Document</td>
+    <td>XPath</td>
   </tr>
   <tr>
     <td><b>INIToJSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen" alt="ini"></td>
     <td>net.minidev.json.JSONObject</td>
+    <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>INIToObjectMapper&lt;T&gt;</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen" alt="ini"></td>
     <td>T (user-defined)</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><b>JSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
     <td>net.minidev.json.JSONObject</td>
+    <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>PropertiesMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
     <td>java.util.Properties</td>
+    <td>key/value</td>
   </tr>
   <tr>
     <td><b>PropertiesToObjectMapper&lt;T&gt;</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
     <td>T (user-defined)</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><b>StringMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=Any&color=lightgray" alt="any"></td>
     <td>java.util.String</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="3"><b>confectory-datamapper-json-org</b></td>
     <td><b>JsonOrgJSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
     <td rowspan="3">org.json.JSONObject</td>
+    <td rowspan="3">JsonPath</td>
   </tr>
   <tr>
     <td><b>JsonOrgPropertiesToJSONObjectMapper</b></td>
@@ -170,69 +190,84 @@ There are several mappers available for different purposes, as enumerated in the
     <td><b>GsonJsonObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
     <td>com.google.gson.JsonObject</td>
+    <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>GsonJsonToObjectMapper&lt;T&gt;</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
     <td>T (user-defined)</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-json</b></td>
     <td><b>JacksonJsonNodeMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
+    <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>JacksonJsonToObjectMapper&lt;T&gt;</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
     <td>T (user-defined)</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-toml</b></td>
     <td><b>JacksonTOMLToJsonNodeMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=TOML&color=teal" alt="toml"></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
+    <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>JacksonTOMLToObjectMapper&lt;T&gt;</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=TOML&color=teal" alt="toml"></td>
     <td>T (user-defined)</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-xml</b></td>
     <td><b>JacksonXMLToJsonNodeMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
+    <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>JacksonXMLToObjectMapper&lt;T&gt;</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
     <td>T (user-defined)</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-yaml</b></td>
     <td><b>JacksonYAMLToJsonNodeMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
     <td>com.fasterxml.jackson.databind.JsonNode</td>
+    <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>JacksonYAMLToObjectMapper&lt;T&gt;</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
     <td>T (user-defined)</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-snakeyaml</b></td>
     <td><b>YAMLToJSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
     <td>net.minidev.json.JSONObject</td>
+    <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>YAMLToObjectMapper&lt;T&gt;</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
     <td>T (user-defined)</td>
+    <td>N/A</td>
   </tr>
 </tbody>
 </table>
+
 ______________________________
 
-<sup>1</sup> Since 2.4.0
+<sup>1</sup> Since 2.6.0
+
+<sup>2</sup> Since 2.4.0
