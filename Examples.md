@@ -1,4 +1,5 @@
-- [[Load properties file from classpath|Examples#load-properties-file-from-classpath]]
+- [[Load properties file from classpath (generic way)|Examples#load-properties-file-from-classpath-generic-way]]
+- [[Load properties file from classpath (type-safe way)|Examples#load-properties-file-from-classpath-type-safe-way]]
 - [[Load properties file as POJO|Examples#load-properties-file-as-pojo]]
 - [[Load JSON document from the file system as JSONObject|Examples#Load-json-document-from-the-file-system-as-jsonobject]]
 - [[Load JSON document as POJO using Gson|Examples#Load-json-document-as-pojo-using-gson]]
@@ -16,7 +17,55 @@
 
 
 
-# Load properties file from classpath
+# Load properties file from classpath (generic way)
+
+This example demonstrates how to load a properties file from the classpath.
+
+| :information_source: Required module     | confectory-core |
+|------------------------------------------|-----------------|
+| :ballot_box_with_check: Required version | 2.6.0+          |
+
+> Suppose you have the following properties file in your classpath (my-app.properties):
+>
+> ````properties
+> web.enable=true
+> web.host=localhost
+> web.port=1910
+> ````
+
+1. Using the `ConfigurationBuilder` class, create a new `Configuration<?>` as follows:
+
+````java
+import net.obvj.confectory.*;
+...
+Configuration<?> config = Configuration.builder()
+        .source("my-app.properties"))
+        .build();
+````
+
+2. Use the *getters* available in the `Configuration` class to access the loaded properties values by key:
+
+````java
+System.out.println(config.getBoolean("web.enable")); // result: true
+System.out.println(config.getString("web.host"));    // result: "localhost"
+System.out.println(config.getInteger("web.port"));   // result: 1910
+````
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
+
+
+
+***
+
+
+
+
+# Load properties file from classpath (type-safe way)
 
 This example demonstrates how to load a properties file from the classpath.
 
@@ -71,6 +120,7 @@ This example demonstrates loading a properties file into a POJO (user-defined ob
 
 | :information_source: Required module  |  confectory-core |
 |---------------------------------------|------------------|
+| :ballot_box_with_check: Required version | 1.2.0+          |
 
 > Suppose you have the following properties file in your classpath (my-app.properties):
 >
@@ -256,8 +306,9 @@ MyBean myBean = config.getBean();
 
 This example demonstrates how to load an XML document from the classpath and use XPath to query its elements and attributes.
 
-| :information_source: Required module  |  confectory-core |
-|---------------------------------------|------------------|
+| :information_source: Required module     | confectory-core |
+|------------------------------------------|-----------------|
+| :ballot_box_with_check: Required version | 2.4.0+          |
 
 > Suppose you have the following XML file available in your classpath (agents.xml):
 >
@@ -570,8 +621,9 @@ System.out.println(config.getInteger("$.database.ports[0]")); // result: 8001
 
 This example demonstrates how to merge two YAML configuration sources.
 
-| :information_source: Required module  | confectory-datamapper-snakeyaml |
-|---------------------------------------|---------------------------------|
+| :information_source: Required module     | onfectory-datamapper-snakeyaml  |
+|------------------------------------------|---------------------------------|
+| :ballot_box_with_check: Required version | 2.2.0+                          |
 
 > Suppose you have the following files:
 >
