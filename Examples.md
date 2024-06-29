@@ -25,6 +25,21 @@ This example demonstrates how to load a properties file from the classpath.
 |------------------------------------------|-----------------|
 | :ballot_box_with_check: Required version | 2.6.0+          |
 
+
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction TB
+    subgraph Properties
+        direction RL
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  Properties -- 2️⃣ load --> my-application.properties
+  id1(User) -- 3️⃣ get...(key) --> Configuration
+```
+
+
 > Suppose you have the following properties file in your classpath (my-app.properties):
 >
 > ````properties
@@ -72,6 +87,19 @@ This example demonstrates how to load a properties file from the classpath.
 | :information_source: Required module  |  confectory-core |
 |---------------------------------------|------------------|
 
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction TB
+    subgraph Properties
+        direction RL
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  Properties -- 2️⃣ load --> my-application.properties
+  id1(User) -- 3️⃣ get...(key) --> Configuration
+```
+
 > Suppose you have the following properties file in your classpath (my-app.properties):
 >
 > ````properties
@@ -118,9 +146,22 @@ System.out.println(config.getInteger("web.port"));   // result: 1910
 
 This example demonstrates loading a properties file into a POJO (user-defined object).
 
-| :information_source: Required module  |  confectory-core |
-|---------------------------------------|------------------|
+| :information_source: Required module     | confectory-core |
+|------------------------------------------|-----------------|
 | :ballot_box_with_check: Required version | 1.2.0+          |
+
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction TB
+    subgraph MyProperties
+        direction RL
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  MyProperties -- 2️⃣ load as POJO --> my-app.properties
+  id1(User) -- 3️⃣ get() --> Configuration
+```
 
 > Suppose you have the following properties file in your classpath (my-app.properties):
 >
@@ -173,6 +214,19 @@ This example demonstrates how to load a JSON document from a local file in the f
 
 | :information_source: Required module  |  confectory-core |
 |---------------------------------------|------------------|
+
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction TB
+    subgraph JSONObject
+        direction RL
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  JSONObject-- 2️⃣ load --> agents.json
+  id1(User) -- 3️⃣ get...(jsonpath) --> Configuration
+```
 
 > Suppose you have the following JSON document in the file system (agents.json):
 >
@@ -236,6 +290,19 @@ This example demonstrates loading a JSON document into a POJO (user-defined obje
 
 | :information_source: Required module  |  confectory-datamapper-gson |
 |---------------------------------------|-----------------------------|
+
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction TB
+    subgraph MyBean
+        direction RL
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  MyBean-- 2️⃣ load as POJO --> agents.json
+  id1(User) -- 3️⃣ get() --> Configuration
+```
 
 > Suppose you have the following JSON document in your classpath (agents.json):
 >
@@ -310,6 +377,19 @@ This example demonstrates how to load an XML document from the classpath and use
 |------------------------------------------|-----------------|
 | :ballot_box_with_check: Required version | 2.4.0+          |
 
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction TB
+    subgraph Document
+        direction RL
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  Document-- 2️⃣ load --> agents.xml
+  id1(User) -- 3️⃣ get...(xpath) --> Configuration
+```
+
 > Suppose you have the following XML file available in your classpath (agents.xml):
 >
 > ````xml
@@ -369,6 +449,19 @@ This example demonstrates how to load an XML document from a URL into a `JSONObj
 
 | :information_source: Required module  |  confectory-datamapper-json-org |
 |---------------------------------------|---------------------------------|
+
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction LR
+    subgraph JSONObject
+        direction TB
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  JSONObject -- 2️⃣ load XML as JSON --> URL
+  id1(User) -- 3️⃣ get...(jsonpath) --> Configuration
+```
 
 > Suppose you have the following XML document returned by a URL:
 >
@@ -455,6 +548,19 @@ This example demonstrates how to load a YAML document into a `JSONObject`.
 | :information_source: Required module  |  confectory-datamapper-snakeyaml |
 |---------------------------------------|----------------------------------|
 
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction LR
+    subgraph JSONObject
+        direction TB
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  JSONObject -- 2️⃣ load as JSON --> person.yaml
+  id1(User) -- 3️⃣ get...(jsonpath) --> Configuration
+```
+
 > Suppose you have the following YAML document (person.yaml):
 >
 > ````yaml
@@ -536,6 +642,19 @@ This example demonstrates how to load a TOML document into Jackson's `JsonNode` 
 
 | :information_source: Required module  |  confectory-datamapper-jackson2-toml |
 |---------------------------------------|--------------------------------------|
+
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction LR
+    subgraph JsonNode
+        direction TB
+    end
+  end
+  id1(User) -- 1️⃣ build --> Configuration
+  JsonNode -- 2️⃣ load as JSON --> application.toml
+  id1(User) -- 3️⃣ get...(jsonpath) --> Configuration
+```
 
 > Suppose you have the following TOML document (application.toml):
 >
@@ -621,9 +740,10 @@ System.out.println(config.getInteger("$.database.ports[0]")); // result: 8001
 
 This example demonstrates how to merge two YAML configuration sources.
 
-| :information_source: Required module     | onfectory-datamapper-snakeyaml  |
+| :information_source: Required module     | confectory-datamapper-snakeyaml |
 |------------------------------------------|---------------------------------|
 | :ballot_box_with_check: Required version | 2.2.0+                          |
+
 
 > Suppose you have the following files:
 >
