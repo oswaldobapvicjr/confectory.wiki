@@ -2,21 +2,21 @@
 
 ````mermaid
 flowchart TD
-    User(["User"]) -->|"property"| c((("<b>Confectory</b>")))
+    User(["User"]) -->|"property"| c((("`**Confectory**`")))
     User -->|"xpath"| c
     User -->|"jsonpath"| c
 
-    c-->properties(["Properties"])
-    c-->ini(["INI"])
-    c-->xml(["XML"])
-    c-->json(["JSON"])
-    c-->yaml(["YAML"])
-    c-->toml(["TOML"])
+    c-->properties("Properties")
+    c-->ini("INI")
+    c-->xml("XML")
+    c-->json("JSON")
+    c-->yaml("YAML")
+    c-->toml("TOML")
 ````
 
 ## Features
 
-- Easy configuration setup, always combining a **Source** (e.g.: file or URL) and a **Mapper**
+- Easy configuration setup, always combining a **Source** (e.g.: classpath, file system, or URL) and a **Mapper**
 - Data query using **JSONPath**, **XPath** or user-defined beans
 - Support for the **best JSON providers** available in the community (e.g.: Jackson, GSON)
 - **Multiple configuration formats** (e.g.: Properties, INI, XML, JSON, YAML, or TOML) with custom precedence levels
