@@ -6,7 +6,7 @@ flowchart TD
     User -->|"xpath"| c
     User -->|"jsonpath"| c
 
-    c-->properties("Properties"):::condensed
+    c-->properties("properties"):::condensed
     c-->ini("INI"):::expanded
     c-->xml("XML"):::expanded
     c-->json("JSON"):::expanded
