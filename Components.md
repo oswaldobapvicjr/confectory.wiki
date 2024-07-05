@@ -252,6 +252,13 @@ There are several mappers available for different purposes, as enumerated in the
     <td>N/A</td>
   </tr>
   <tr>
+    <td><b>confectory-datamapper-saxon12</b></td>
+    <td><b>SaxonXdmNodeMapper<sup>1</sup></b></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
+    <td><sub><sup>net.sf.saxon.s9api.</sub></sup>XdmNode</td>
+    <td>XPath</td>
+  </tr>
+  <tr>
     <td rowspan="2"><b>confectory-datamapper-snakeyaml</b></td>
     <td><b>YAMLToJSONObjectMapper</b></td>
     <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
