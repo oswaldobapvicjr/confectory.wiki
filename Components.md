@@ -120,154 +120,154 @@ There are several mappers available for different purposes, as enumerated in the
     <td rowspan="8"><b>confectory-core</b></td>
     <td><b>DynamicMapper</b><sup>1</sup></td>
     <td>
-        <img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen" alt="ini"><br>
-        <img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"><br>
-        <img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"><br>
-        <img src="https://img.shields.io/static/v1?label=&message=TXT&color=lightgray" alt="txt"><br>
-        <img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="XML">
+        <img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen&logo=googledocs&logoColor=ffffff" alt="ini"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy&logo=json" alt="json"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow&logo=openjdk" alt="properties"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=TXT&color=lightgray&logo=googledocs&logoColor=ffffff" alt="txt"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=XML&color=red&logo=xml" alt="XML">
     </td>
     <td><i>Dynamic</i></td>
     <td><i>Dynamic</i></td>
   </tr>
   <tr>
     <td><b>DocumentMapper</b><sup>2</sup></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red&logo=xml" alt="xml"></td>
     <td><sub><sup>org.w3c.dom.</sub></sup>Document</td>
     <td>XPath</td>
   </tr>
   <tr>
     <td><b>INIToJSONObjectMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen" alt="ini"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen&logo=googledocs&logoColor=ffffff" alt="ini"></td>
     <td><sub><sup>net.minidev.json.</sub></sup>JSONObject</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>INIToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen" alt="ini"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen&logo=googledocs&logoColor=ffffff" alt="ini"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td><b>JSONObjectMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy&logo=json" alt="json"></td>
     <td><sub><sup>net.minidev.json.</sub></sup>JSONObject</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>PropertiesMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow&logo=openjdk" alt="properties"></td>
     <td><sub><sup>java.util.</sub></sup>Properties</td>
     <td>key/value</td>
   </tr>
   <tr>
     <td><b>PropertiesToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow&logo=openjdk" alt="properties"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td><b>StringMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=TXT&color=lightgray" alt="txt"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=TXT&color=lightgray&logo=googledocs&logoColor=ffffff" alt="txt"></td>
     <td><sub><sup>java.util.</sub></sup>String</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="3"><b>confectory-datamapper-json-org</b></td>
     <td><b>JsonOrgJSONObjectMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy&logo=json" alt="json"></td>
     <td rowspan="3"><sub><sup>org.json.</sub></sup>JSONObject</td>
     <td rowspan="3">JsonPath</td>
   </tr>
   <tr>
     <td><b>JsonOrgPropertiesToJSONObjectMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow&logo=openjdk" alt="properties"></td>
   </tr>
   <tr>
     <td><b>JsonOrgXMLToJSONObjectMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red&logo=xml" alt="xml"></td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-gson</b></td>
     <td><b>GsonJsonObjectMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy&logo=json" alt="json"></td>
     <td><sub><sup>com.google.gson.</sub></sup>JsonObject</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>GsonJsonToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy&logo=json" alt="json"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-json</b></td>
     <td><b>JacksonJsonNodeMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy&logo=json" alt="json"></td>
     <td><sub><sup>com.fasterxml.jackson.databind.</sub></sup>JsonNode</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>JacksonJsonToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy" alt="json"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy&logo=json" alt="json"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-toml</b></td>
     <td><b>JacksonTOMLToJsonNodeMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=TOML&color=teal" alt="toml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=TOML&color=teal&logo=toml" alt="toml"></td>
     <td><sub><sup>com.fasterxml.jackson.databind.</sub></sup>JsonNode</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>JacksonTOMLToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=TOML&color=teal" alt="toml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=TOML&color=teal&logo=toml" alt="toml"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-xml</b></td>
     <td><b>JacksonXMLToJsonNodeMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red&logo=xml" alt="xml"></td>
     <td><sub><sup>com.fasterxml.jackson.databind.</sub></sup>JsonNode</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>JacksonXMLToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red&logo=xml" alt="xml"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-jackson2-yaml</b></td>
     <td><b>JacksonYAMLToJsonNodeMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue&logo=yaml" alt="yaml"></td>
     <td><sub><sup>com.fasterxml.jackson.databind.</sub></sup>JsonNode</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>JacksonYAMLToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue&logo=yaml" alt="yaml"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td><b>confectory-datamapper-saxon12</b></td>
     <td><b>SaxonXdmNodeMapper<sup>1</sup></b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red" alt="xml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=XML&color=red&logo=xml" alt="xml"></td>
     <td><sub><sup>net.sf.saxon.s9api.</sub></sup>XdmNode</td>
     <td>XPath</td>
   </tr>
   <tr>
     <td rowspan="2"><b>confectory-datamapper-snakeyaml</b></td>
     <td><b>YAMLToJSONObjectMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue&logo=yaml" alt="yaml"></td>
     <td><sub><sup>net.minidev.json.</sub></sup>JSONObject</td>
     <td>JsonPath</td>
   </tr>
   <tr>
     <td><b>YAMLToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue" alt="yaml"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=YAML&color=blue&logo=yaml" alt="yaml"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
