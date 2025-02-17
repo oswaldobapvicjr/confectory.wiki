@@ -122,7 +122,7 @@ There are several mappers available for different purposes, as enumerated in the
     <td>
         <img src="https://img.shields.io/static/v1?label=&message=INI&color=brightgreen&logo=googledocs&logoColor=ffffff" alt="ini"><br>
         <img src="https://img.shields.io/static/v1?label=&message=JSON&color=navy&logo=json" alt="json"><br>
-        <img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow&logo=openjdk" alt="properties"><br>
+        <img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"><br>
         <img src="https://img.shields.io/static/v1?label=&message=TXT&color=lightgray&logo=googledocs&logoColor=ffffff" alt="txt"><br>
         <img src="https://img.shields.io/static/v1?label=&message=XML&color=red&logo=xml" alt="XML">
     </td>
@@ -155,13 +155,13 @@ There are several mappers available for different purposes, as enumerated in the
   </tr>
   <tr>
     <td><b>PropertiesMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow&logo=openjdk" alt="properties"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
     <td><sub><sup>java.util.</sub></sup>Properties</td>
     <td>key/value</td>
   </tr>
   <tr>
     <td><b>PropertiesToObjectMapper&lt;T&gt;</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow&logo=openjdk" alt="properties"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
     <td>T (user-defined)</td>
     <td>N/A</td>
   </tr>
@@ -180,7 +180,7 @@ There are several mappers available for different purposes, as enumerated in the
   </tr>
   <tr>
     <td><b>JsonOrgPropertiesToJSONObjectMapper</b></td>
-    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow&logo=openjdk" alt="properties"></td>
+    <td><img src="https://img.shields.io/static/v1?label=&message=Properties&color=yellow" alt="properties"></td>
   </tr>
   <tr>
     <td><b>JsonOrgXMLToJSONObjectMapper</b></td>
