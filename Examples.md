@@ -19,11 +19,11 @@
 
 # Load properties file from classpath (generic way)
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-blue?logo=json)
-![Static Badge](https://img.shields.io/badge/Required_version-2.6.0%2B-blue?logo=json)
-![Static Badge](https://img.shields.io/badge/Complexity-low-green)
-
 This example demonstrates loading a properties file from the classpath.
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Required_version-2.6.0%2B-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Complexity-low-darkslategray)
 
 ```mermaid
 flowchart LR
@@ -79,11 +79,11 @@ System.out.println(config.getInteger("web.port"));   // result: 1910
 
 # Load properties file from classpath (type-safe way)
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-blue?logo=json)
-![Static Badge](https://img.shields.io/badge/Required_version-1.0.0%2B-blue?logo=json)
-![Static Badge](https://img.shields.io/badge/Complexity-low-green)
-
 This example demonstrates loading a properties file from the classpath.
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Required_version-1.0.0%2B-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Complexity-low-darkslategray)
 
 ```mermaid
 flowchart LR
@@ -140,11 +140,11 @@ System.out.println(config.getInteger("web.port"));   // result: 1910
 
 # Load properties file as POJO
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-blue?logo=json)
-![Static Badge](https://img.shields.io/badge/Required_version-1.2.0%2B-blue?logo=json)
-![Static Badge](https://img.shields.io/badge/Complexity-low-green)
-
 This example demonstrates loading a properties file into a POJO (user-defined object).
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Required_version-1.2.0%2B-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Complexity-low-darkslategray)
 
 ```mermaid
 flowchart LR
@@ -204,11 +204,11 @@ MyProperties myProperties = config.getBean();
 
 # Load JSON document from the file system as JSONObject
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-blue?logo=json)
-![Static Badge](https://img.shields.io/badge/Required_version-1.0.0%2B-blue?logo=json)
-![Static Badge](https://img.shields.io/badge/Complexity-low-green)
-
 This example demonstrates loading a JSON document from a local file in the file system as a `JSONObject` (json-smart implementation).
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Required_version-1.0.0%2B-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Complexity-low-darkslategray)
 
 ```mermaid
 flowchart LR
@@ -279,11 +279,11 @@ JSONObject json = config.getBean();
 
 # Load JSON document as POJO using Gson
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--gson-purple?logo=json)
-![Static Badge](https://img.shields.io/badge/Required_version-1.2.0%2B-purple?logo=json)
-![Static Badge](https://img.shields.io/badge/Complexity-low-green)
-
 This example demonstrates loading a JSON document into a POJO (user-defined object) using Gson as the mapping provider.
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--gson-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Required_version-1.2.0%2B-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Complexity-low-darkslategray)
 
 ```mermaid
 flowchart LR
@@ -363,11 +363,11 @@ MyBean myBean = config.getBean();
 
 # Load XML file from classpath
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-blue?logo=xml)
-![Static Badge](https://img.shields.io/badge/Required_version-2.4.0%2B-blue?logo=xml)
-![Static Badge](https://img.shields.io/badge/Complexity-low-green)
-
 This example demonstrates loading an XML document from the classpath and uses XPath to query its elements and attributes.
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-darkslategray?logo=xml)
+![Static Badge](https://img.shields.io/badge/Required_version-2.4.0%2B-darkslategray?logo=xml)
+![Static Badge](https://img.shields.io/badge/Complexity-low-darkslategray)
 
 ```mermaid
 flowchart LR
@@ -435,11 +435,11 @@ System.out.println(config.getString("//agents/agent[class='Agent2']/interval"));
 
 # Load XML from URL as JSONObject
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--json--org-purple?logo=json)
-![Static Badge](https://img.shields.io/badge/Required_version-1.2.0%2B-purple?logo=json)
-![Static Badge](https://img.shields.io/badge/Complexity-medium-yellow)
-
 This example demonstrates loading an XML document from a URL into a `JSONObject` (json.org reference implementation).
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--json--org-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Required_version-1.2.0%2B-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Complexity-medium-yellow)
 
 ```mermaid
 flowchart LR
@@ -535,11 +535,11 @@ System.out.println(config.getString("**.agent[?(@.class=='Agent1')].interval"));
 
 # Load YAML document as JSONObject using SnakeYAML
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--snakeyaml-purple?logo=yaml)
-![Static Badge](https://img.shields.io/badge/Required_version-1.1.0%2B-purple?logo=yaml)
-![Static Badge](https://img.shields.io/badge/Complexity-medium-yellow)
-
 This example demonstrates loading a YAML document into a `JSONObject`.
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--snakeyaml-darkslategray?logo=yaml)
+![Static Badge](https://img.shields.io/badge/Required_version-1.1.0%2B-darkslategray?logo=yaml)
+![Static Badge](https://img.shields.io/badge/Complexity-medium-yellow)
 
 ```mermaid
 flowchart LR
@@ -631,11 +631,11 @@ System.out.println(config.getLong("$.contactDetails[?(@.type=='mobile')].number"
 
 # Load TOML document as JsonNode
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--jackson2--toml-purple?logo=toml)
-![Static Badge](https://img.shields.io/badge/Required_version-1.1.0%2B-purple?logo=toml)
-![Static Badge](https://img.shields.io/badge/Complexity-medium-yellow)
+This example demonstrates loading a TOML document into Jackson's `JsonNode` for queries using JSONPath.
 
-This example demonstrates loading a TOML document into Jackson's `JsonNode` for queries using JSONPath:
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--jackson2--toml-darkslategray?logo=toml)
+![Static Badge](https://img.shields.io/badge/Required_version-1.1.0%2B-darkslategray?logo=toml)
+![Static Badge](https://img.shields.io/badge/Complexity-medium-yellow)
 
 ```mermaid
 flowchart LR
@@ -731,11 +731,11 @@ System.out.println(config.getInteger("$.database.ports[0]")); // result: 8001
 
 # Merge two YAML files
 
-![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--snakeyaml-purple?logo=yaml)
-![Static Badge](https://img.shields.io/badge/Required_version-2.2.0%2B-purple?logo=yaml)
-![Static Badge](https://img.shields.io/badge/Complexity-high-red)
+This example demonstrates how to merge two YAML configuration sources (into a single JSON document in memory).
 
-This example demonstrates how to merge two YAML configuration sources.
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--datamapper--snakeyaml-darkslategray?logo=yaml)
+![Static Badge](https://img.shields.io/badge/Required_version-2.2.0%2B-darkslategray?logo=yaml)
+![Static Badge](https://img.shields.io/badge/Complexity-high-red)
 
 ```mermaid
 flowchart LR
