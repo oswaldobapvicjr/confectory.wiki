@@ -20,17 +20,17 @@ There are a few disadvantages to using Properties files on more robust configura
 
 ## Initialization file (INI)
 
-Although not standardized, the INI format is like Properties, with an additional feature that the key/value pairs can be organized into sections, still keeping the format simple and human-readable. It also supports comment lines (starting with either the `#` or `!` sign) and middle spaces in the key part.
+Although not standardized, the INI format is like Properties, with an additional feature that the key/value pairs can be organized into sections, still keeping the format simple and human-readable. It also supports comment lines (starting with either the `#` or `;` sign) and middle spaces in the key part.
 
 ````ini
-# Comment line
+;Comment line
 [database]
-server=10.110.1.12
-port=1910
+server 10.110.1.12
+port   1910
 
 [web]
-server=10.110.1.24
-port=8080
+server 10.110.1.24
+port   8080
 ````
 
 A disadvantage of the INI format is the lack of standardization, with features that vary depending on the selected provider.
