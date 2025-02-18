@@ -173,7 +173,7 @@ flowchart LR
 > public class MyProperties {
 >     @Property("web.host") private String host;
 >     @Property("web.port") private int port;
->    // getters and setters omitted
+>     // getters and setters omitted
 > ````
 
 1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `MyProperties`, combined with the `PropertiesToObjectMapper`:
@@ -251,19 +251,19 @@ flowchart LR
 >     @Property("debug_mode") private final boolean debugMode;
 >     @Property("render") private final RenderConfig render;
 >     @Property("network") private final NetworkConfig network;
->     // getters and setters omitted
+>     // getters omitted
 > }
 > ...
 > class RenderConfig {
 >     @Property("frameskip") private final int frameSkip;
 >     @Property("scaler") private final String scaler;
->     // getters and setters omitted
+>     // getters omitted
 > }
 > ...
 > class NetworkConfig {
 >     @Property("read_timeout") private final int readTimeout;
 >     @Property("write_timeout") private final int writeTimeout;
->     // getters and setters omitted
+>     // getters omitted
 > }
 > ````
 
