@@ -8,7 +8,7 @@ Some applications use **binary formats**, typically for speed and size optimizat
 
 This is the simplest and most popular type used by Java applications as the JVM provides out-of-the-box support for this file format.
 
-Each line represents a single property that consists of a pair of strings, in the formats `key=value`, `key:value`, or `key value`. Keys cannot contain middle spaces. Single-quotes and double-quotes are considered part of the string. Leading spaces are insignificant but trailing spaces in the value part are not trimmed. Lines starting with either the `#` or `!` sign are interpreted as comment lines.
+Each line represents a single property that consists of a pair of strings, in the formats `key=value`, `key:value`, or `key value`. Keys cannot contain middle spaces. Single and double quotes are considered part of the string. Leading spaces are insignificant but trailing spaces in the value part are not trimmed. Lines starting with the `#` or `!` sign are interpreted as comment lines.
 
 ````properties
 # Comment line
@@ -20,7 +20,7 @@ There are a few disadvantages to using Properties files on more robust configura
 
 ## Initialization file (INI)
 
-Although not standardized, the INI format is like Properties, with an additional feature that the key/value pairs can be organized into sections, still keeping the format simple and human-readable. It also supports comment lines (starting with either the `#` or `;` sign) and middle spaces in the key part.
+Although not standardized, the INI format is like Properties, with an additional feature that the key/value pairs can be organized into sections, still keeping the format simple and human-readable. It also supports comment lines (starting with the `#` or `;` sign).
 
 ````ini
 ;Comment line
