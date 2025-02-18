@@ -1,6 +1,9 @@
+### Summary
+
 - [[Load properties file from classpath (generic way)|Examples#load-properties-file-from-classpath-generic-way]]
 - [[Load properties file from classpath (type-safe way)|Examples#load-properties-file-from-classpath-type-safe-way]]
 - [[Load properties file as POJO|Examples#load-properties-file-as-pojo]]
+- [[Load INI file as POJO|Examples#load-ini-file-as-pojo]]
 - [[Load JSON document from the file system as JSONObject|Examples#Load-json-document-from-the-file-system-as-jsonobject]]
 - [[Load JSON document as POJO using Gson|Examples#Load-json-document-as-pojo-using-gson]]
 - [[Load XML file from classpath|Examples#Load-xml-file-from-classpath]]
@@ -193,6 +196,98 @@ MyProperties myProperties = config.getBean();
 🔝 [[Back to top|Examples]]
 </td></tr>
 </table>
+
+
+
+
+***
+
+
+
+
+# Load INI file as POJO
+
+This example demonstrates loading an INI file into a POJO (user-defined object).
+
+![Static Badge](https://img.shields.io/badge/Required_module-confectory--core-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Required_version-2.0.0%2B-darkslategray?logo=json)
+![Static Badge](https://img.shields.io/badge/Complexity-low-darkslategray)
+
+```mermaid
+flowchart LR
+  subgraph Configuration
+    direction TB
+    object["☕ MyConfig"]
+  end
+  u([User]) -- 1️⃣ build --> Configuration
+  object -- 2️⃣ load as POJO --> file["📄 my-app.ini"]
+  u -- 3️⃣ get() --> Configuration
+```
+
+> Suppose you have the following INI file in your classpath (my-app.ini):
+>
+> ````ini
+> ;Sample INI file
+> title          My Application
+> debug_mode     false
+> 
+> [render]
+> ;This section contains parameters to tune the speed and quality of the graphics
+> frameskip      0
+> scaler         normal2x
+> 
+> [network]
+> read_timeout   0
+> write_timeout  0
+> ````
+>
+> And the following classes:
+>
+> ````java
+> public class MyConfig {
+>     @Property("title") private final String title;
+>     @Property("debug_mode") private final boolean debugMode;
+>     @Property("render") private final RenderConfig render;
+>     @Property("network") private final NetworkConfig network;
+>    // getters and setters omitted
+> }
+> ...
+> class RenderConfig {
+>     @Property("frameskip") private final int frameSkip;
+>     @Property("scaler") private final String scaler;
+>    // getters and setters omitted
+> }
+> ...
+> class NetworkConfig {
+>     @Property("read_timeout") private final int readTimeout;
+>     @Property("write_timeout") private final int writeTimeout;
+>    // getters and setters omitted
+> }
+> ````
+
+1. Using the `ConfigurationBuilder` class, create a new `Configuration` of `MyConfig`, combined with the `INIToObjectMapper`:
+
+````java
+Configuration<MyProperties> config = new ConfigurationBuilder<MyConfig>()
+        .source(new ClasspathFileSource("my-app.ini"))
+        .mapper(new INIToObjectMapper<>(MyConfig.class))
+        .build();
+````
+
+2. Use the `getBean()` method available in the `Configuration` class to access the loaded object:
+
+````java
+MyConfig myConfig = config.getBean();
+boolean debugMode = myConfig.isDebugMode();
+int readTimeout = myConfig.getNetworkConfig().getReadTimeout();
+````
+
+<table>
+<tr><td>
+🔝 [[Back to top|Examples]]
+</td></tr>
+</table>
+
 
 
 
