@@ -189,6 +189,8 @@ Configuration<MyProperties> config = new ConfigurationBuilder<MyProperties>()
 
 ````java
 MyProperties myProperties = config.getBean();
+String host = myProperties.getHost();
+int port = myProperties.getPort();
 ````
 
 <table>
@@ -249,19 +251,19 @@ flowchart LR
 >     @Property("debug_mode") private final boolean debugMode;
 >     @Property("render") private final RenderConfig render;
 >     @Property("network") private final NetworkConfig network;
->    // getters and setters omitted
+>     // getters and setters omitted
 > }
 > ...
 > class RenderConfig {
 >     @Property("frameskip") private final int frameSkip;
 >     @Property("scaler") private final String scaler;
->    // getters and setters omitted
+>     // getters and setters omitted
 > }
 > ...
 > class NetworkConfig {
 >     @Property("read_timeout") private final int readTimeout;
 >     @Property("write_timeout") private final int writeTimeout;
->    // getters and setters omitted
+>     // getters and setters omitted
 > }
 > ````
 
