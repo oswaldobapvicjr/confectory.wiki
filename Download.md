@@ -15,6 +15,7 @@ Click on the Maven Central Repository link associated with each module for instr
 | **confectory-datamapper-jackson2-toml** | [2.6.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-toml/2.6.0/jar) |
 | **confectory-datamapper-jackson2-xml**  | [2.6.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-xml/2.6.0/jar)  |
 | **confectory-datamapper-jackson2-yaml** | [2.6.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-jackson2-yaml/2.6.0/jar) |
+| **confectory-datamapper-saxon12**       | [2.6.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-saxon12/2.6.0/jar)       |
 | **confectory-datamapper-snakeyaml**     | [2.6.0](https://search.maven.org/artifact/net.obvj/confectory-datamapper-snakeyaml/2.6.0/jar)     |
 
 ***
