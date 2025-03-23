@@ -11,6 +11,7 @@ This page contains links to the Javadoc API Documentation for each module and ve
 | **confectory-datamapper-jackson2-toml** | [2.6.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-toml/2.6.0) |
 | **confectory-datamapper-jackson2-xml**  | [2.6.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/2.6.0)  |
 | **confectory-datamapper-jackson2-yaml** | [2.6.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/2.6.0) |
+| **confectory-datamapper-saxon12**       | [2.6.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-saxon12/2.6.0)       |
 | **confectory-datamapper-snakeyaml**     | [2.6.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/2.6.0)     |
 
 ***
