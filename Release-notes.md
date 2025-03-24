@@ -1,3 +1,34 @@
+## 2.6.0 <sup>(2025-03)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.6.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.6.0)
+
+#### New features/enhancements
+
+- `[#176]` **[core]** Add new `DynamicMapper` class
+- `[#177]` New module **confectory-datamapper-saxon12** created
+
+#### Bug fixes
+- `[#202]` **[core]** INI mapper not recognizing key/value pairs separated by spaces
+
+#### Security enhancements
+
+- [#174] **[core]** Upgrade org.objenesis:objenesis to 3.4
+- [#186] **[core]** Upgrade org.apache.commons:commons-lang3 to 3.17.0
+- [#190] **[core]** Upgrade commons-io:commons-io to 2.18.0
+- [#192] **[core]** Upgrade org.apache.commons:commons-text to 1.13.0
+- [#194] **[core]** Upgrade net.minidev:json-smart to 2.5.2
+- [#196] **[datamapper-gson]** Upgrade com.google.code.gson:gson to 2.12.1
+- [#197] **[datamapper-snakeyaml]** Upgrade org.yaml:snakeyaml from to 2.4
+- [#198] **[core]** Upgrade org.slf4j:slf4j-api to 2.0.17
+- [#200] **[datamapper-jackson2-\*]** Upgrade jackson-dataformat-* to 2.18.3
+
+#### Other improvements
+
+- [#179] **[core]** Upgrade net.obvj:jsonmerge-core to 1.2.3
+- [#199] **[core]** Upgrade net.obvj:junit-utils to 1.9.0
+- [#203] **[core]** Upgrade net.obvj:performetrics to 2.6.0
+
+
+***
+
 ## 2.5.0 <sup>(2024-03)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.5.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.5.0)
 
 #### New features/enhancements
