@@ -1,6 +1,25 @@
 This page contains links to the Javadoc API Documentation for each module and version.
 
-## Latest release: 2.6.0 <sup>(2025-03)</sup>
+## Latest release: 2.7.0 <sup>(2026-08)</sup>
+
+| Module                                  | Javadoc                                                                            |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| **confectory-core**                     | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-core/2.7.0)                     |
+| **confectory-datamapper-json-org**      | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-json-org/2.7.0)      |
+| **confectory-datamapper-gson**          | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-gson/2.7.0)          |
+| **confectory-datamapper-jackson2-json** | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-json/2.7.0) |
+| **confectory-datamapper-jackson2-toml** | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-toml/2.7.0) |
+| **confectory-datamapper-jackson2-xml**  | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-xml/2.7.0)  |
+| **confectory-datamapper-jackson2-yaml** | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/2.7.0) |
+| **confectory-datamapper-saxon12**       | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-saxon12/2.7.0)       |
+| **confectory-datamapper-snakeyaml**     | [2.7.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/2.7.0)     |
+
+***
+
+<details>
+<summary>Older releases</summary>
+
+## 2.6.0 <sup>(2025-03)</sup>
 
 | Module                                  | Javadoc                                                                            |
 |-----------------------------------------|------------------------------------------------------------------------------------|
@@ -13,11 +32,6 @@ This page contains links to the Javadoc API Documentation for each module and ve
 | **confectory-datamapper-jackson2-yaml** | [2.6.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-jackson2-yaml/2.6.0) |
 | **confectory-datamapper-saxon12**       | [2.6.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-saxon12/2.6.0)       |
 | **confectory-datamapper-snakeyaml**     | [2.6.0](https://javadoc.io/doc/net.obvj/confectory-datamapper-snakeyaml/2.6.0)     |
-
-***
-
-<details>
-<summary>Older releases</summary>
 
 ## 2.5.0 <sup>(2024-03)</sup>
 
