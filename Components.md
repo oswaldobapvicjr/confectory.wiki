@@ -15,7 +15,7 @@ A Configuration is an object that consists of the combination of a data **Source
 <tbody>
   <tr>
     <td><b>source</b></td>
-    <td>[[Source|Components#Source]]</td>
+    <td>String/[[Source|Components#Source]]</td>
     <td>The source associated with this configuration</td>
     <td>Yes</td>
     <td>N/A</td>
@@ -24,7 +24,7 @@ A Configuration is an object that consists of the combination of a data **Source
     <td><b>mapper</b></td>
     <td>[[Mapper|Components#Mapper]]</td>
     <td>The mapper associated with this configuration</td>
-    <td>Yes</td>
+    <td>No</td>
     <td>DynamicMapper<sup>1</sup></td>
    </tr>
   <tr>
@@ -51,7 +51,7 @@ A Configuration is an object that consists of the combination of a data **Source
    <tr>
     <td><b>lazy</b></td>
     <td>boolean</td>
-    <td>A flag determining that the source shall not be loaded until the data is needed</td>
+    <td>A flag determining that the source shall not be loaded until a property is requested</td>
     <td>No</td>
     <td>false</td>
    </tr>
