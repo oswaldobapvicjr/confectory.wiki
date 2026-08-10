@@ -1,3 +1,30 @@
+## 2.7.0 <sup>(2026-08)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.7.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.7.0)
+
+#### New features/enhancements
+- `[#204]` **[core]** Infer mapper type automatically based on the first source bytes
+- `[#226]` **[core]** Add **Java 25** to Maven workflow matrix  
+- `[#230]` **[core]** Move release process from manual to **GitHub Actions (GHA)**  
+
+#### Bug fixes
+- `[#229]` **[core/datamapper-saxon12]** Support XPath expressions that do not return a node set  
+
+#### Security enhancements
+- `[#206][#213][#227]` **[core]** Upgrade org.apache.commons:commons-text from 1.13.0 → 1.15.0  
+- `[#211][#221][#225]` **[core]** Upgrade org.apache.commons:commons-lang3 from 3.17.0 → 3.20.0  
+- `[#205][#215][#224]` **[core]** Upgrade commons-io:commons-io from 2.18.0 → 2.21.0  
+- `[#207][#209][#220]` **[datamapper-gson]** Upgrade com.google.code.gson:gson from 2.12.1 → 2.13.2  
+- `[#208][#216]` **[datamapper-jackson2-toml]** Upgrade jackson-dataformat-toml from 2.18.3 → 2.19.2  
+- `[#210][#218][#222]` **[datamapper-jackson2-xml]** Upgrade jackson-dataformat-xml from 2.19.0 → 2.20.1  
+- `[#228]` **[datamapper-jackson2-core]** Upgrade jackson-databind from 2.20.1 → 2.21.0  
+- `[#217]` **[core]** Upgrade net.minidev:json-smart from 2.5.2 → 2.6.0  
+- `[#219]` **[datamapper-snakeyaml]** Upgrade org.yaml:snakeyaml from 2.4 → 2.5  
+- `[#223]` **[datamapper-jsonpath]** Upgrade com.jayway.jsonpath:json-path from 2.9.0 → 2.10.0  
+
+#### Other improvements
+- `[#214]` **[core]** Upgrade net.obvj:jsonmerge-core from 1.2.3 → 1.2.4  
+
+***
+
 ## 2.6.0 <sup>(2025-03)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/confectory?color=blue&versionPrefix=2.6.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:confectory-*%20AND%20v:2.6.0)
 
 #### New features/enhancements
@@ -10,21 +37,21 @@
 
 #### Security enhancements
 
-- [#174] **[core]** Upgrade org.objenesis:objenesis to 3.4
-- [#186] **[core]** Upgrade org.apache.commons:commons-lang3 to 3.17.0
-- [#190] **[core]** Upgrade commons-io:commons-io to 2.18.0
-- [#192] **[core]** Upgrade org.apache.commons:commons-text to 1.13.0
-- [#194] **[core]** Upgrade net.minidev:json-smart to 2.5.2
-- [#196] **[datamapper-gson]** Upgrade com.google.code.gson:gson to 2.12.1
-- [#197] **[datamapper-snakeyaml]** Upgrade org.yaml:snakeyaml from to 2.4
-- [#198] **[core]** Upgrade org.slf4j:slf4j-api to 2.0.17
-- [#200] **[datamapper-jackson2-\*]** Upgrade jackson-dataformat-* to 2.18.3
+- `[#174]` **[core]** Upgrade org.objenesis:objenesis to 3.4
+- `[#186]` **[core]** Upgrade org.apache.commons:commons-lang3 to 3.17.0
+- `[#190]` **[core]** Upgrade commons-io:commons-io to 2.18.0
+- `[#192]` **[core]** Upgrade org.apache.commons:commons-text to 1.13.0
+- `[#194]` **[core]** Upgrade net.minidev:json-smart to 2.5.2
+- `[#196]` **[datamapper-gson]** Upgrade com.google.code.gson:gson to 2.12.1
+- `[#197]` **[datamapper-snakeyaml]** Upgrade org.yaml:snakeyaml from to 2.4
+- `[#198]` **[core]** Upgrade org.slf4j:slf4j-api to 2.0.17
+- `[#200]` **[datamapper-jackson2-\*]** Upgrade jackson-dataformat-* to 2.18.3
 
 #### Other improvements
 
-- [#179] **[core]** Upgrade net.obvj:jsonmerge-core to 1.2.3
-- [#199] **[core]** Upgrade net.obvj:junit-utils to 1.9.0
-- [#203] **[core]** Upgrade net.obvj:performetrics to 2.6.0
+- `[#179]` **[core]** Upgrade net.obvj:jsonmerge-core to 1.2.3
+- `[#199]` **[core]** Upgrade net.obvj:junit-utils to 1.9.0
+- `[#203]` **[core]** Upgrade net.obvj:performetrics to 2.6.0
 
 
 ***
